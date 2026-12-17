@@ -1,0 +1,16 @@
+item,value,unit
+F1 test,10000,cases
+F2 test,10000,cases
+KIT4,22,frames
+DENG,79,frames
+Lymph,23,condition/case IDs
+Lymph target,92,ROIs
+Lymph decoy,92,ROIs
+Learned models,B2; MSF; B2-FA; MSF-FA,architectures/arms
+Seeds,42; 43; 44,fine-tuning seeds
+Selected learned arm-seed combinations,12,checkpoints
+All arm-seed combinations including deterministic B0,13,combinations
+Intact,1,fault state (|S|=0)
+Single electrode faults,16,fault states (|S|=1)
+Double electrode faults,8,sampled pairs per case (|S|=2)
+Primary E1 noisy SNR,50,dB

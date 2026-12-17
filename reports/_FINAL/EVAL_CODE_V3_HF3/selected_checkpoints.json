@@ -1,0 +1,110 @@
+[
+  {
+    "epoch": 19,
+    "model": "B2",
+    "path": "reports/_PILOT_S2/full/B2_epoch_19.pt",
+    "score": 0.8617613979389607,
+    "seed": 42,
+    "sha256": "eb46a9ad66c680d86d32deff8431fd475490b0babbabc12dbd3f3a9c55835c78",
+    "stage": "S2"
+  },
+  {
+    "epoch": 20,
+    "model": "MSF",
+    "path": "reports/_PILOT_S2/full/MSF_epoch_20.pt",
+    "score": 0.8524026544327545,
+    "seed": 42,
+    "sha256": "6269bdeb4a6cfb505d4e6a738a5364b5578ead00bdb4b3198bc2fe6fb4a66348",
+    "stage": "S2"
+  },
+  {
+    "epoch": 8,
+    "model": "B2-FA",
+    "path": "reports/_PILOT_S3/FULL/B2-FA_epoch_08.pt",
+    "score": 0.8258572659781152,
+    "seed": 42,
+    "sha256": "bbd457d1e01c7cf30e4625cbb97bd040ec8f61e11a1d4810cc08a7b8288aca5a",
+    "stage": "S3"
+  },
+  {
+    "epoch": 8,
+    "model": "MSF-FA",
+    "path": "reports/_PILOT_S3/FULL/MSF-FA_epoch_08.pt",
+    "score": 0.8239882461946128,
+    "seed": 42,
+    "sha256": "f9978508f9c342eff4c1bc30d1c6fbb5ecfa1163fea629d0e73fa33a59279304",
+    "stage": "S3"
+  },
+  {
+    "epoch": 20,
+    "model": "B2",
+    "path": "reports/_FINAL/E3/seed43/S2/B2_epoch_20.pt",
+    "score": 0.8611071005309343,
+    "seed": 43,
+    "sha256": "b0badd5c98f54ef8ae1e5dfcd463851b5cfe8c14a359d8dd94a8f56729d775f4",
+    "stage": "S2"
+  },
+  {
+    "epoch": 20,
+    "model": "MSF",
+    "path": "reports/_FINAL/E3/seed43/S2/MSF_epoch_20.pt",
+    "score": 0.852717209110286,
+    "seed": 43,
+    "sha256": "7d9efccd5336250a2087501c832366e796e8f3af6d59ab6fd372c5039196d5bc",
+    "stage": "S2"
+  },
+  {
+    "epoch": 8,
+    "model": "B2-FA",
+    "path": "reports/_FINAL/E3/seed43/S3/B2-FA_epoch_08.pt",
+    "score": 0.825870898009428,
+    "seed": 43,
+    "sha256": "b6c3874e9f33d28f14b184928bcf367fdd6d595520bf005b46c489c400466bd4",
+    "stage": "S3"
+  },
+  {
+    "epoch": 8,
+    "model": "MSF-FA",
+    "path": "reports/_FINAL/E3/seed43/S3/MSF-FA_epoch_08.pt",
+    "score": 0.8266521659951251,
+    "seed": 43,
+    "sha256": "5a6d9d232a12d4f6ebfed3ed650e3547c232ecbd553d4a64a1eb3cacde20f57b",
+    "stage": "S3"
+  },
+  {
+    "epoch": 17,
+    "model": "B2",
+    "path": "reports/_FINAL/E3/seed44/S2/B2_epoch_17.pt",
+    "score": 0.8622736521447094,
+    "seed": 44,
+    "sha256": "351fca15eeb9abec2a00aa0206ec6066fc14f2ac956a25ecfc86e1ebc287b547",
+    "stage": "S2"
+  },
+  {
+    "epoch": 19,
+    "model": "MSF",
+    "path": "reports/_FINAL/E3/seed44/S2/MSF_epoch_19.pt",
+    "score": 0.8531953119379727,
+    "seed": 44,
+    "sha256": "7d390307b9c07449e8c1ffde4e06b92c9d4154ae5f07b48d3ef32489501a4a96",
+    "stage": "S2"
+  },
+  {
+    "epoch": 7,
+    "model": "B2-FA",
+    "path": "reports/_FINAL/E3/seed44/S3/B2-FA_epoch_07.pt",
+    "score": 0.8249412800718943,
+    "seed": 44,
+    "sha256": "3a9e51704e95589971b8c4f410e4c59e5dc384249661b94310d7a9750465d720",
+    "stage": "S3"
+  },
+  {
+    "epoch": 8,
+    "model": "MSF-FA",
+    "path": "reports/_FINAL/E3/seed44/S3/MSF-FA_epoch_08.pt",
+    "score": 0.8243438008487457,
+    "seed": 44,
+    "sha256": "109d1041387dcbe55a7b4e1245daee587488e84b48db83e21048299b760d61d9",
+    "stage": "S3"
+  }
+]

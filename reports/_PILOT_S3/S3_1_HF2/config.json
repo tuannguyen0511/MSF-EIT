@@ -1,0 +1,173 @@
+{
+  "B0_metric_definition": "D_mask(B0)=D_imgB(B0); same S2 eroded ROI, 4-connected cleanup <4 px, unchanged GT",
+  "B0_support_rule": "abs_image_gt_0.05",
+  "arms": [
+    "B0-rows",
+    "B2-zero",
+    "B2-FA",
+    "MSF-intact",
+    "MSF-FA"
+  ],
+  "artifact_registry_sha256": {
+    "reports/_PILOT_S3/P0b/output_sha256.json": "5967b20c756e5bb72602656032a40344df0cb4a2202fc28d0243442a1187fed9",
+    "reports/_PILOT_S3/P0b_HF1/output_sha256.json": "8c9a81d1098998c1850e5464b710c41054444dcfa8496f8663d1d2b2df5c51af",
+    "reports/_PILOT_S3/P0b_HF2/output_sha256.json": "909576f53b71744bd9e7378f9f19984eed0e2c73dcf2e48c2d6247d0a3fe2a2f",
+    "reports/_PILOT_S3/P0b_HF3/output_sha256.json": "e6435c980773b95c3abf17b2af6612926efe246f62684cd77eec9184f20265e4",
+    "reports/_PILOT_S3/output_sha256.json": "11443354c52465ca7cc108045682f67ae7ae8ce26b5458c8c5279a9be4e42cc2"
+  },
+  "authorized_scope": "SMOKE_ONLY",
+  "batch": 128,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "blockers": [],
+  "body_lr": 0.0001,
+  "bootstrap": {
+    "ci": "paired percentile 95%",
+    "n": 10000,
+    "seed": 42,
+    "unit": "case"
+  },
+  "checkpoint_binding": "DEFERRED: resolve from completed S2 report SHA table, full selection_frozen.json and output registry; never select during prep",
+  "conventions_sha256": "f5c9afbbba0389e567ead10d0ecd928a1788de049f1b7cf3b099c771e3435628",
+  "decision": {
+    "baseline": "max F1 single-fault D_mask among B0-rows/B2-zero/B2-FA; exact ties first in arm order; F2 uses same arm",
+    "ci_lower_strictly_positive": true,
+    "drop_max": 0.03,
+    "f2_same_sign": true,
+    "go_gap": 0.03,
+    "intact_drop_max": 0.01,
+    "precedence": "STOP first, GO second, GRAY all remaining",
+    "stop_gap": 0.01
+  },
+  "epoch_order": "successive default_rng(42) permutations of F1 then F2 ordered source_index",
+  "epochs": 8,
+  "execution_authorized": true,
+  "fault_id_ranges": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      16
+    ],
+    [
+      17,
+      136
+    ]
+  ],
+  "fault_probabilities": [
+    0.5,
+    0.3,
+    0.2
+  ],
+  "fault_rng": "numpy.default_rng(42+global sample exposure index); index=(epoch-1)*160000+position in permutation; same index for both arms",
+  "fixed_eval_once": [
+    "B0-rows",
+    "B2-zero",
+    "MSF-intact"
+  ],
+  "full_execution_authorized": false,
+  "gain_consistency": {
+    "absolute_error": 3.375077994860476e-14,
+    "contract_R_sim": 12.5650935818076,
+    "limit": 1e-12,
+    "recomputed_R_sim": 12.565093581807567,
+    "relative_error": 2.6860746980405226e-15
+  },
+  "gain_policy": "all arms: same g_S formula; intact R_sim from locked G2 contract; all nonempty R_sim from unchanged P0 artifact",
+  "gn_input": "g_S*raw float64 then FP32 cast; intact/zero use locked S2 projector F.linear and scatter; nonempty rows use cached R_S cast FP32 then F.linear and same scatter",
+  "gn_operator_precision": "FP32 S2 GNVoltageProjector",
+  "head_lr": 0.001,
+  "hf2_review_sha256": "31818ef89102cf70c95eb6b2c7e8698421b75fb3d7b8db720db26b005b4fc51a",
+  "intact_R_sim": 12.5650935818076,
+  "intact_gain_contract_path": "results/P1_MSF_G/G2_freeze/contract.json",
+  "intact_gain_contract_sha256": "b9277dffccd9d4ab088b122ca1f73f86dbaf258a29e75b3da81c2217a5836e73",
+  "loss": "exact S2 loss_parts: L_BRANCHNORM_V1+BCE_ROI+1-SoftDice_ROI; epsilon=1, target abs(y)>0.05, full disk",
+  "metrics": "exact S2 metrics, 2-pixel erosion and 4-connected cleanup <4 px for D_mask/D_imgB; D_half unchanged",
+  "microbatch": 32,
+  "min_lr": 1e-06,
+  "msf_input": "V1(g_S * zero-filled raw), then masked z=0; HF1 masked subclass",
+  "optimizer": "AdamW",
+  "precision": "FP32",
+  "previous_runner_sha256": "ee1d3582a2d6915f253695cbe4920c0e92cd07889348b1f268b1632f3180ca58",
+  "real_data": false,
+  "review_sha256": "72a8c8629e28f8969f5037022f8e5731442ee6b670c955fbcbc192d9dd570300",
+  "runner_sha256": "7b5f791feffcab670a1dc1cf3428b130c09795a0fba20528a987f0aac52a6ba1",
+  "s2_config_sha256": "f1efd53f1d58125f96b803c9a595805ad92fc35551ceaa272d1c1400ac34405d",
+  "s2_id_sha256": {
+    "F1_train_ids.txt": "f29a4a730ce23add719b0ac4c6ce6c8099fde65605361b8a51be1f44aa54bc04",
+    "F1_val_ids.txt": "3e9373873507d3ab94f8d4781e7657e0e0b607e6fc5b0bc15935676b30beda08",
+    "F2_train_ids.txt": "f29a4a730ce23add719b0ac4c6ce6c8099fde65605361b8a51be1f44aa54bc04",
+    "F2_val_ids.txt": "385beefed409c54b2298383c63ef84059aae2541280160be6d632ff02f49c2a3"
+  },
+  "schema": "PILOT_S3_1_HF2",
+  "seed": 42,
+  "selection": "mean across F1/F2 of .5 D_mask0 + .3 D_mask1 + .2 D_mask2; earliest tie; pair results decision-free except explicit selection weight",
+  "smoke_prerequisites": "S2 complete, selected checkpoint SHA binding validated, Director smoke release and separate GPU launcher; never execute in this CPU preparation CLI",
+  "source_sha256": {
+    "manifest.csv": "ddc557f10396324f67178f465a1f8e2f83fb3c4b6c5b8dfa83bc77f8f7fb77d9",
+    "msf/baselines.py": "ef9ad40f8f8a0e2a1242c6d1909b504652039ba1522d18f0f7763174fa29d2b8",
+    "msf/data.py": "383e3e808614ac88c230f733c23c9e8d93cb69573610a07f5f3e5ca37f288fef",
+    "msf/model_msf.py": "b7b22b38227f48087920d664e098a95ed09a2ac44a0e8176cff0ac9f1d6745e9",
+    "msf/train.py": "0bcf8312f0690ecb402945ecbc591cc2e644477d40788a33d687ca24823e5de1",
+    "ref/R_gn_hpf.npz": "98f06f8c90a76b477743682dccdcd1a566786937bb57d4ddb5e61128a6e09cb9",
+    "ref/j2c2_info.npz": "07d8d0b068ae7db1483ca5f5bd47a73ea5944653cd6cc1c1a76f5250daa5dd06",
+    "ref/protocol_adj208.npz": "65af7f333889dcbdaa408c736360a72bcdaef48e452b5483fb51474f5faea43d",
+    "reports/DIRECTOR_REVIEW_PILOT_S3_1_HF1.md": "31818ef89102cf70c95eb6b2c7e8698421b75fb3d7b8db720db26b005b4fc51a",
+    "reports/DIRECTOR_SPEC_PILOT_S3.md": "2a54584f6082bee9ae0c1005658a4a178b8f935d3e6795a0a66e9f936bf0ce88",
+    "reports/PILOT_S3_P0b_HF3.md": "4f4939eaa9381e513a3755afe43b96ea4403deb1b903759c949ee646310b4a8e",
+    "reports/_MSF_T_T1b_impl/F1_val_indices.txt": "3e9373873507d3ab94f8d4781e7657e0e0b607e6fc5b0bc15935676b30beda08",
+    "reports/_MSF_T_T1b_impl/F2_val_indices.txt": "385beefed409c54b2298383c63ef84059aae2541280160be6d632ff02f49c2a3",
+    "reports/_MSF_T_T1b_impl/train_msft.py": "eb4dbf5c6259703584ea4c274aa3846178b1cba1f24f2c6255ac6978f91c6918",
+    "reports/_P14_G26_branchnorm/branch_norm.json": "ff746827fd481dcd38873fd5a3763d5493c932127d38bc3e782454c32ea801f4",
+    "reports/_PILOT_S2/config.json": "f1efd53f1d58125f96b803c9a595805ad92fc35551ceaa272d1c1400ac34405d",
+    "reports/_PILOT_S2/output_sha256.json": "65653bbdcc5c399aa1ad17a3d1b884c8c3ff9b3461e7bee475d3479eec85b169",
+    "reports/_PILOT_S2/pilot_S2_full_launcher.py": "e1d5559252476be5c3907f5738d041bae7237f9d35c129b38a649755ff92b170",
+    "reports/_PILOT_S2/pilot_runner.py": "1c8949dc33679e272788b704def51e6458e3cd35d77ae7206fc3e94a29888579",
+    "reports/_PILOT_S2/smoke_result.json": "a10f9024f865a2ac7fa366709a8e563b45fcf318b457b97972b02ce98509d458",
+    "reports/_PILOT_S3/P0b/independent_data_tests.csv": "c5cf66c179df28efac7e33b7645732b34aa523f4913517a40444b3b48b70576b",
+    "reports/_PILOT_S3/P0b_HF1/gn_factors.npz": "2c6e23f12e85fd30785e2035bf73bc69560547edfce96c6e0554c4238e03c0a3",
+    "reports/_PILOT_S3/P0b_HF3/HF3_execution.log": "ab9c9039b6f9fadaf4790459e80f19fad907c9ddaa2f34625166d820958fa870",
+    "reports/_PILOT_S3/P0b_HF3/final_receipt.json": "4a4ac622b2b9f06bb1114bc88698586cb5182f4413ac3d30cf151cfebf25c058",
+    "reports/_PILOT_S3/fault_gain.npz": "d6971570fd92e0952252254b8a1a0b0b69eec09e778d25142003a57bcf26b9a7",
+    "reports/_PILOT_S3/fault_sets.npz": "3c5f5ec4133bc6ab5c7d558d1c3ea32702790a7f6407ff9b270defbd4e6fee65",
+    "reports/_PILOT_S3/pilot_s3_p0.py": "d24943a0ee91f42b39a9a0f5b85b6c4b73c0ea18fae491c7138531a901d12a90",
+    "reports/_PILOT_S3/val_pairs.csv": "8c5fca83d80663ec5c8ce7b21f6d986aa64a2c2510edce05e804957b50f3f618",
+    "results/P1_MSF_G/G1/identity.json": "12b342f24d0a003cc524283003bf7bc5e74c5f7212248c7c922c7d05c623afde",
+    "results/P1_MSF_G/G2_freeze/contract.json": "b9277dffccd9d4ab088b122ca1f73f86dbaf258a29e75b3da81c2217a5836e73",
+    "results/P1_THRESH_SWEEP/runner.py": "2ac84d5a45a2f4c67a1c0d01e07a482c76caf401289b88ee9fdfa63cc04c2a43",
+    "runs/P14_B2_RETRAIN_G27_EPOCHS_C50_S42/epoch_036.pt": "954812067abda7e5bba55bbca0bace1cdf88ca10f1542e5ad72ebad160210e11",
+    "runs/P14_R1R2_R1_C50_S42/epoch_019.pt": "cf37b3b6ec4e0212cc36e98d1d6e36358735045d2227f1bf1971cbf32d37b24c",
+    "runs/P1_MSF_T_T2/B3/epoch_004/receipt.json": "eb024df50aec117287a390587636ff4a6cfb38277e04f6f85a4d73d9cc879aaa",
+    "scalers/V1_C_F1F2_50.npz": "d5147d1293fc65f0dace11b75abec215af7332df96d10540ed2303581a19aad2"
+  },
+  "spec_sha256": "2a54584f6082bee9ae0c1005658a4a178b8f935d3e6795a0a66e9f936bf0ce88",
+  "steps_per_epoch": 1250,
+  "test_split": false,
+  "total_steps": 10000,
+  "train_counts": {
+    "F1": 80000,
+    "F2": 80000
+  },
+  "train_noise": "S2 replay_noise, zero-based epoch, nominal uniform 40\u201370 dB per frame, full 208 RMS before masking, no augmentation",
+  "training_order": [
+    "B2-FA",
+    "MSF-FA"
+  ],
+  "val_counts": {
+    "F1": 2000,
+    "F2": 2000
+  },
+  "val_fault_counts": [
+    1,
+    16,
+    8
+  ],
+  "val_noise": "S2 replay_noise, nominal 50 dB both frames, same realization across arms and faults",
+  "val_pairs_sha256": "8c5fca83d80663ec5c8ce7b21f6d986aa64a2c2510edce05e804957b50f3f618",
+  "warmup": 300,
+  "weight_decay": 0.01
+}

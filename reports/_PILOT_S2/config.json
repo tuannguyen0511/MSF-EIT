@@ -1,0 +1,86 @@
+{
+  "R_sim": 12.5650935818076,
+  "analysis_status": "future only; fixed nominal val SNR=50; no additional SNR sweeps authorized",
+  "augmentation": false,
+  "batch": 128,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "body_lr": 0.0001,
+  "bootstrap": {
+    "paired_n": 10000,
+    "seed": 42
+  },
+  "contrast_bins": [
+    0.05,
+    0.18,
+    0.4,
+    1
+  ],
+  "decision": "GO-MSF iff F1>=B2-0.01 and F2 paired lower CI>0 and F1>=0.92 and F2>=0.85; GRAY if not GO and max F1>=0.92; STOP if max F1<0.90; otherwise unspecified Director review",
+  "epochs": 20,
+  "id_sha256": {
+    "F1_train_ids.txt": "f29a4a730ce23add719b0ac4c6ce6c8099fde65605361b8a51be1f44aa54bc04",
+    "F1_val_ids.txt": "3e9373873507d3ab94f8d4781e7657e0e0b607e6fc5b0bc15935676b30beda08",
+    "F2_train_ids.txt": "f29a4a730ce23add719b0ac4c6ce6c8099fde65605361b8a51be1f44aa54bc04",
+    "F2_val_ids.txt": "385beefed409c54b2298383c63ef84059aae2541280160be6d632ff02f49c2a3"
+  },
+  "loss": "S1 unchanged",
+  "microbatch": 32,
+  "min_lr": 1e-06,
+  "nominal_val_frame_snr_db": [
+    50,
+    50
+  ],
+  "optimizer": "AdamW",
+  "precision": "FP32",
+  "review_sha256": "8ff879f531f88a2019a691773912c81d6712ee145478a742c06dc30d229b4f01",
+  "schema": "PILOT_S2_0",
+  "seed": 42,
+  "selection": "equal mean F1 and F2 noisy D_mask; earliest tie; epochs 1-20 (epoch0 support untrained, descriptive)",
+  "snr_bins": [
+    40,
+    50,
+    60,
+    70
+  ],
+  "source_sha256": {
+    "manifest.csv": "ddc557f10396324f67178f465a1f8e2f83fb3c4b6c5b8dfa83bc77f8f7fb77d9",
+    "msf/baselines.py": "ef9ad40f8f8a0e2a1242c6d1909b504652039ba1522d18f0f7763174fa29d2b8",
+    "msf/data.py": "383e3e808614ac88c230f733c23c9e8d93cb69573610a07f5f3e5ca37f288fef",
+    "msf/model_msf.py": "b7b22b38227f48087920d664e098a95ed09a2ac44a0e8176cff0ac9f1d6745e9",
+    "msf/train.py": "0bcf8312f0690ecb402945ecbc591cc2e644477d40788a33d687ca24823e5de1",
+    "ref/R_gn_hpf.npz": "98f06f8c90a76b477743682dccdcd1a566786937bb57d4ddb5e61128a6e09cb9",
+    "ref/j2c2_info.npz": "07d8d0b068ae7db1483ca5f5bd47a73ea5944653cd6cc1c1a76f5250daa5dd06",
+    "ref/protocol_adj208.npz": "65af7f333889dcbdaa408c736360a72bcdaef48e452b5483fb51474f5faea43d",
+    "reports/_MSF_T_T1b_impl/F1_val_indices.txt": "3e9373873507d3ab94f8d4781e7657e0e0b607e6fc5b0bc15935676b30beda08",
+    "reports/_MSF_T_T1b_impl/F2_val_indices.txt": "385beefed409c54b2298383c63ef84059aae2541280160be6d632ff02f49c2a3",
+    "reports/_MSF_T_T1b_impl/train_msft.py": "eb4dbf5c6259703584ea4c274aa3846178b1cba1f24f2c6255ac6978f91c6918",
+    "reports/_P14_G26_branchnorm/branch_norm.json": "ff746827fd481dcd38873fd5a3763d5493c932127d38bc3e782454c32ea801f4",
+    "results/P1_MSF_G/G1/identity.json": "12b342f24d0a003cc524283003bf7bc5e74c5f7212248c7c922c7d05c623afde",
+    "results/P1_THRESH_SWEEP/runner.py": "2ac84d5a45a2f4c67a1c0d01e07a482c76caf401289b88ee9fdfa63cc04c2a43",
+    "runs/P14_B2_RETRAIN_G27_EPOCHS_C50_S42/epoch_036.pt": "954812067abda7e5bba55bbca0bace1cdf88ca10f1542e5ad72ebad160210e11",
+    "runs/P14_R1R2_R1_C50_S42/epoch_019.pt": "cf37b3b6ec4e0212cc36e98d1d6e36358735045d2227f1bf1971cbf32d37b24c",
+    "runs/P1_MSF_T_T2/B3/epoch_004/receipt.json": "eb024df50aec117287a390587636ff4a6cfb38277e04f6f85a4d73d9cc879aaa",
+    "scalers/V1_C_F1F2_50.npz": "d5147d1293fc65f0dace11b75abec215af7332df96d10540ed2303581a19aad2"
+  },
+  "steps_per_epoch": 1250,
+  "support_lr": 0.001,
+  "total_steps": 25000,
+  "train_counts": {
+    "F1": 80000,
+    "F2": 80000
+  },
+  "val_counts": {
+    "F1": 2000,
+    "F2": 2000
+  },
+  "val_csv_sha256": "8157333bb2f9ce7274ef62a946e1574bc1ad7c9d6e3b0c23542fa0320ba8d205",
+  "views": [
+    "noisy",
+    "clean"
+  ],
+  "warmup": 500,
+  "weight_decay": 0.01
+}

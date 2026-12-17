@@ -1,0 +1,17 @@
+{
+  "reports/_FINAL/EVAL/E2/aggregate/seed_mean_sd.csv": "9b51b9bd9203bbba60fd8948a9bf978a58cc79d5b0171466b4e8a6a816738a78",
+  "reports/_FINAL/EVAL/E2/aggregate/summary.csv": "c082687d639b88222fcd5f32a2421a7a3056e5840ad69923c78395f215a0db9c",
+  "reports/_FINAL/EVAL/E2/cases/B0_sNone/rows.csv": "64ca63baaa51911bd987587cf814ad516396397c165923d32fcba46decb17680",
+  "reports/_FINAL/EVAL/E2/cases/B2-FA_s42/rows.csv": "768f0ef73c46374fefabda95ab3fb8c446e02679d650776711f463c295bb96c6",
+  "reports/_FINAL/EVAL/E2/cases/B2-FA_s43/rows.csv": "26b82b2410f3c9dbd38994325561ce2e19b70c56cf8d57bb693278543474b19a",
+  "reports/_FINAL/EVAL/E2/cases/B2-FA_s44/rows.csv": "df67bd09cb632f1991a2729e52387aab1d46f6ef0df2a8c799214f704aee6638",
+  "reports/_FINAL/EVAL/E2/cases/B2_s42/rows.csv": "8e6e9292409ba757b21cc7a21ac45782fb57f97f0bd72520adcb6299d7e031aa",
+  "reports/_FINAL/EVAL/E2/cases/B2_s43/rows.csv": "8c9c192d2088b13479ca184193bd5cf234235dadf30a41ed59a8908c03e0ac23",
+  "reports/_FINAL/EVAL/E2/cases/B2_s44/rows.csv": "994053533e92c6c1116a22236f15bfde19ab0bb42c2d1d2373bba120f52c9c1c",
+  "reports/_FINAL/EVAL/E2/cases/MSF-FA_s42/rows.csv": "afab8916acbadc4c130fd66c36e71c1c24a6d1609b1fbb85eb9ceb2842af70c6",
+  "reports/_FINAL/EVAL/E2/cases/MSF-FA_s43/rows.csv": "223b2be2136a27c0120634a9f298432f2416945de88c2e36e3e875f1f1107934",
+  "reports/_FINAL/EVAL/E2/cases/MSF-FA_s44/rows.csv": "42cd05fc03efd26d20ac663bfe0a9e749f138185067a2f7283d31f57a309149d",
+  "reports/_FINAL/EVAL/E2/cases/MSF_s42/rows.csv": "838340792beebdb4f8166cef22c43f5aef620fe9ac66e46d93822c1d2d5c0550",
+  "reports/_FINAL/EVAL/E2/cases/MSF_s43/rows.csv": "12f5bda177a1bfb4eefef51307bdf33cca7a4909417f10cc05d7613a94ea4b51",
+  "reports/_FINAL/EVAL/E2/cases/MSF_s44/rows.csv": "6240ff1c1dceb1e0a1ffcf0d5b9c0e3eff0abb6af365583c81b3f61843b18ea5"
+}

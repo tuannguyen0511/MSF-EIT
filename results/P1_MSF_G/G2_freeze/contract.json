@@ -1,0 +1,72 @@
+{
+  "R_sim": 12.5650935818076,
+  "batch_size": 8,
+  "bootstrap_draws": 10000,
+  "checkpoints": {
+    "B2": [
+      "runs/P14_B2_RETRAIN_G27_EPOCHS_C50_S42/epoch_036.pt",
+      "954812067abda7e5bba55bbca0bace1cdf88ca10f1542e5ad72ebad160210e11"
+    ],
+    "B3": [
+      "runs/P14_G27_B3_C50_ORIGINAL_FULL40_S42/last.pt",
+      "8ba4eafa5df0d5630f3a9856eb20997f5e24c7d6a4bb9528f44bf6e766b56517"
+    ],
+    "MSF": [
+      "runs/P14_R1R2_R1_C50_S42/epoch_019.pt",
+      "cf37b3b6ec4e0212cc36e98d1d6e36358735045d2227f1bf1971cbf32d37b24c"
+    ]
+  },
+  "comparators": [
+    "B0",
+    "B2-G",
+    "B3-G",
+    "MSF-original"
+  ],
+  "dependencies": {
+    "code/_executor_p1_e1_r1_v1/e1.py": "b7d0a29ca6b73ea0861095879e82f353db0c906e90ccb7eb243c82cc84e5510a",
+    "manifest.csv": "ddc557f10396324f67178f465a1f8e2f83fb3c4b6c5b8dfa83bc77f8f7fb77d9",
+    "msf/baselines.py": "ef9ad40f8f8a0e2a1242c6d1909b504652039ba1522d18f0f7763174fa29d2b8",
+    "msf/data.py": "383e3e808614ac88c230f733c23c9e8d93cb69573610a07f5f3e5ca37f288fef",
+    "msf/infer.py": "cfb1f2ee8737661b3e467a5b38b6940f65e0a9dd482f09e150a6908140f441ec",
+    "msf/lock.py": "b974b65e566a71919d2a6e81e956576d117fad83827544d7172acbe1822cb9a0",
+    "msf/model_msf.py": "b7b22b38227f48087920d664e098a95ed09a2ac44a0e8176cff0ac9f1d6745e9",
+    "msf/train.py": "0bcf8312f0690ecb402945ecbc591cc2e644477d40788a33d687ca24823e5de1",
+    "ref/R_gn_hpf.npz": "98f06f8c90a76b477743682dccdcd1a566786937bb57d4ddb5e61128a6e09cb9",
+    "ref/j2c2_info.npz": "07d8d0b068ae7db1483ca5f5bd47a73ea5944653cd6cc1c1a76f5250daa5dd06",
+    "ref/protocol_adj208.npz": "65af7f333889dcbdaa408c736360a72bcdaef48e452b5483fb51474f5faea43d",
+    "reports/P1_E1_sim_manifest.json": "c5c9e9df2db835b4157709e84f613a3fd25237698ed046cc67eb70fb61c07d21",
+    "reports/P1_MSF_G_val.md": "fecf97351a675c6f1b30796d7c720bb15f871d87e13677e1780de77a72e080c9",
+    "results/P1_MSF_G/G1/identity.json": "12b342f24d0a003cc524283003bf7bc5e74c5f7212248c7c922c7d05c623afde",
+    "results/P1_MSF_G/G1/runner.py": "5046b238fdb1055436df5096ecc0bdfaf33802955039d2f1be79990a6aafc8d7",
+    "results/P1_MSF_R/R0/input_v1r.py": "2a3c05a653ece15728cf59db955aaeb72066c16047ce6aa41bc7e0e0e44fc9f0",
+    "results/P1_MSF_R/R2/runner.py": "291fece83435e2ea6c28aa13ca29cee0462ea74c26f57cacd466879e67b25232",
+    "results/P1_THRESH_SWEEP/apply/frozen_thresholds.json": "c94e501d7ab22be1e82434f5823c2cba67223d003cb2d22629a16ff8f264b212",
+    "results/P1_THRESH_SWEEP/apply/runner.py": "d8484d7eadb40c2e07fa153ec9c073429d507889ddac51b9b41ddaddfb601c91",
+    "results/P1_THRESH_SWEEP/e1_threshold_function.py": "e4946bf5c5e08b9e242c419ca1c34bddd28542849a99a282960abdc9c920b49f",
+    "results/P1_THRESH_SWEEP/runner.py": "2ac84d5a45a2f4c67a1c0d01e07a482c76caf401289b88ee9fdfa63cc04c2a43",
+    "results/P1_THRESH_SWEEP/val_ext/runner.py": "f3cba83b931b7eb9ac5b80937480731679f44f968f009d3175115f8377bf4666",
+    "runs/P14_B2_RETRAIN_G27_EPOCHS_C50_S42/epoch_036.pt": "954812067abda7e5bba55bbca0bace1cdf88ca10f1542e5ad72ebad160210e11",
+    "runs/P14_G27_B3_C50_ORIGINAL_FULL40_S42/last.pt": "8ba4eafa5df0d5630f3a9856eb20997f5e24c7d6a4bb9528f44bf6e766b56517",
+    "runs/P14_R1R2_R1_C50_S42/epoch_019.pt": "cf37b3b6ec4e0212cc36e98d1d6e36358735045d2227f1bf1971cbf32d37b24c",
+    "scalers/V1_C_F1F2_50.npz": "d5147d1293fc65f0dace11b75abec215af7332df96d10540ed2303581a19aad2"
+  },
+  "device": "CPU",
+  "formula": "g=R_sim/||v_ref||_2; v_cal=g*v_raw",
+  "noise": "frozen sample_noise test 50 dB; noisy reference from R0",
+  "q1_margin": -0.02,
+  "review_sha256": "532056af18957bc81dc4f9be66f5324145cfaf09420e8be699a6fd6c28e92238",
+  "runner_sha256": "b04b29ea6302781aba00aff61fa1878c870c7db501ad9bf0845718e3d63c2f30",
+  "scaler_sha256": "d5147d1293fc65f0dace11b75abec215af7332df96d10540ed2303581a19aad2",
+  "schema": "MSF_G_G2_FREEZE_V1",
+  "scope": "F1/F2 E1 test only",
+  "seed": 42,
+  "threads": 4,
+  "threshold_manifest_sha256": "c94e501d7ab22be1e82434f5823c2cba67223d003cb2d22629a16ff8f264b212",
+  "thresholds": {
+    "B0": 0.65,
+    "B1": 0.5,
+    "B2": 0.08,
+    "B3": 0.3,
+    "MSF": 0.1
+  }
+}

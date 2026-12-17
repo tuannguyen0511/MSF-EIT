@@ -1,0 +1,9 @@
+{
+  "fixed_fault1_separate": true,
+  "iqr_seconds": 0.3709262500000001,
+  "median_seconds": 19.947401550000002,
+  "n_random": 10,
+  "q1_seconds": 19.827576725,
+  "q3_seconds": 20.198502975,
+  "seed": 42
+}

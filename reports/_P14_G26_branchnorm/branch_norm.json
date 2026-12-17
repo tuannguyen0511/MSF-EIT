@@ -1,0 +1,28 @@
+{
+  "branch": "C50",
+  "disk_pixels": 3228,
+  "domains": {
+    "F1": {
+      "a": 1.386185824631107,
+      "c": 16.394537361828004,
+      "n_train": 80000
+    },
+    "F2": {
+      "a": 0.024144978216174416,
+      "c": 0.006710749397320164,
+      "n_train": 80000
+    }
+  },
+  "means_npz_sha256": "f173e5c4bca3b5c13a28d7a0eacc89688e1f5c7b7a77a7662e74ca9f2a73d21f",
+  "n_train": 160000,
+  "noise": false,
+  "project": "MSF_EIT",
+  "rule": "a=mean_train_abs_deviation_from_branch_pixel_mean; c=mean_train_squared_deviation",
+  "scaler_sha256": "d5147d1293fc65f0dace11b75abec215af7332df96d10540ed2303581a19aad2",
+  "schema": "LOSS_BRANCHNORM_V1",
+  "seed": 42,
+  "source_sha256": "fe2356966048287767d641b4d33ec751f5c059648a440aa2f4235aa4ca72d2ff",
+  "source_shards_digest": "e9f1028e1ebd3122618f16906629340c1eb855c7bf5fe9af20e032cd085cd7f9",
+  "task": "P1.4_G26_LOSS_BRANCHNORM_V1",
+  "train_labels_only": true
+}

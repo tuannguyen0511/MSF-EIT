@@ -1,0 +1,11 @@
+# Python >= 3.10. One environment that runs the quick start, the model code and
+# the figure/table scripts. torch >= 2.4 is needed for NumPy 2 (pandas 3 needs it).
+# The paper's training and evaluation ran with Python 3.11.9, torch 2.3.1+cu118
+# and numpy 1.26.4; the figures with pandas 3.1 and matplotlib 3.11.
+torch>=2.4
+numpy>=2.0.2
+scipy>=1.11
+h5py>=3.9
+pandas>=2.1
+matplotlib>=3.8
+psutil>=5.9

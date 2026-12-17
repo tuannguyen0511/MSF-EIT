@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Inference latency at |S| = 0, median [IQR] in ms (50 warm-up, 200 timed runs; GPU Quadro M6000, CPU Xeon E5-2680 v4, 1 thread).}
+\label{tab:Tab5a_M1_latency}
+\small
+\begin{tabular}{llrrr}
+\toprule
+Model & GPU device (ms) & GPU end-to-end (ms) & CPU device (ms) & CPU end-to-end (ms) \\
+\midrule
+GN & 0.51 [0.05] & 0.67 [0.04] & 0.25 [0.02] & 0.30 [0.02] \\
+B2 & 7.60 [0.64] & 7.62 [0.49] & 60.66 [8.11] & 59.90 [8.45] \\
+B2-FA & 7.64 [0.38] & 8.15 [0.37] & 58.86 [4.70] & 55.56 [6.39] \\
+MSF & 39.12 [3.32] & 37.04 [3.68] & 579.08 [50.71] & 626.06 [47.83] \\
+MSF-FA & 45.04 [4.98] & 47.27 [5.99] & 557.11 [66.49] & 593.51 [70.20] \\
+\bottomrule
+\end{tabular}
+\end{table}

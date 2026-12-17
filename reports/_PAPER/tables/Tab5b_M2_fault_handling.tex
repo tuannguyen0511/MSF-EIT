@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Fault handling cost. GN: cache of reduced-Jacobian operators for every fault set up to the |S| limit. A new fault set without a cache needs one EIDORS re-solve: median 19.9 s [IQR 0.37 s], n = 10. MSF-FA needs one Boolean mask of 208 entries.}
+\label{tab:Tab5b_M2_fault_handling}
+\small
+\begin{tabular}{llrr}
+\toprule
+$|S|$ limit & GN operators & FP64 (MiB) & FP32 (MiB) \\
+\midrule
+0 & 1 & 5.1 & 2.6 \\
+1 & 17 & 66.6 & 33.3 \\
+2 & 137 & 404.7 & 202.3 \\
+3 & 697 & 1531.6 & 765.8 \\
+4 & 2517 & 4067.3 & 2033.7 \\
+\bottomrule
+\end{tabular}
+\end{table}

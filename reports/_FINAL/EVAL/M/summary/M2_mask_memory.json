@@ -1,0 +1,5 @@
+{
+  "all_137_masks_bool_bytes": 28496,
+  "scope": "Boolean payload only; not total model memory",
+  "single_mask_bool_bytes": 208
+}
