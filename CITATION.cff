@@ -4,12 +4,6 @@ title: "MSF-EIT: fault-aware learned EIT with arbitrary failed electrodes"
 authors:
   - family-names: "Nguyen Diep"
     given-names: "Quoc Tuan"
-  - family-names: "Huynh"
-    given-names: "Hoang Nhut"
-  - family-names: "Tran"
-    given-names: "Trung Nghia"
-  - family-names: "Ching"
-    given-names: "Congo Tak Shing"
 version: 1.0.0
 repository-code: "https://github.com/tuannguyen0511/MSF-EIT"
 license: MIT
