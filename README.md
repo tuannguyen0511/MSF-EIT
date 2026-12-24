@@ -10,6 +10,11 @@ reconstruction on the remaining rows (B0-rows) and a GN-image U-Net refiner (B2,
 B2-FA). Evaluation covers two simulated domains (F1, F2), two public phantom
 datasets (KIT4, Deng) and a lymphedema limb phantom.
 
+The folder [`displacement/`](displacement/README.md) holds the later work on displaced
+electrodes: estimation of the electrode angles from the reference frame, networks
+trained with displaced electrodes, and the saline-tank measurements. The KIT4 and
+Deng evaluations below belong to an earlier stage and are not part of that paper.
+
 The repository holds code and aggregate results only. It contains no
 measurement data, no generated simulation data and no trained weights
 (see [Data availability](#data-availability)).
@@ -22,6 +27,7 @@ reads files by project-relative paths and checks their SHA-256 (see
 
 | Path | Contents |
 |---|---|
+| `displacement/` | Detached and displaced electrodes: code and result tables, with its own README |
 | `examples/quickstart.py` | Runs MSF with a fault mask on CPU; needs no data |
 | `msf/` | MSF model, data loading and V1 voltage scaling, baselines (B2 U-Net, GN projector), trainer, metrics |
 | `code/` | Simulation and data preparation (MATLAB/EIDORS and Python), GN operator export, base-model training drivers |
@@ -130,6 +136,7 @@ directly without these checks.
 | KIT4 open 2-D EIT data (cases 1-22) | https://fips.fi/open-datasets/eit-datasets/2d-electrical-impedance-tomography-dataset/ ; cite Hauptmann et al., arXiv:1704.01178 (2017). |
 | Deng et al. tank data (79 frames) | Deng et al., *IEEE Transactions on Industrial Electronics* (2026), https://doi.org/10.1109/TIE.2026.3675106 ; request access from the original authors. |
 | Lymphedema limb phantom measurements | Not distributed. Available from the corresponding author on reasonable request. |
+| Saline-tank measurements | Not distributed. Available from the corresponding authors on reasonable request. |
 | Trained weights | Not distributed. Available from the corresponding author on reasonable request. |
 
 ## Citation

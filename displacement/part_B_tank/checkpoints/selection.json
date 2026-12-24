@@ -1,0 +1,44 @@
+{
+ "B2-FA_s42.pt": {
+  "model": "B2-FA",
+  "seed": 42,
+  "epoch": 8,
+  "sha256": "bbd457d1e01c7cf30e4625cbb97bd040ec8f61e11a1d4810cc08a7b8288aca5a",
+  "source": "reports/_PILOT_S3/FULL/B2-FA_epoch_08.pt"
+ },
+ "MSF-FA_s42.pt": {
+  "model": "MSF-FA",
+  "seed": 42,
+  "epoch": 8,
+  "sha256": "f9978508f9c342eff4c1bc30d1c6fbb5ecfa1163fea629d0e73fa33a59279304",
+  "source": "reports/_PILOT_S3/FULL/MSF-FA_epoch_08.pt"
+ },
+ "B2-FA_s43.pt": {
+  "model": "B2-FA",
+  "seed": 43,
+  "epoch": 8,
+  "sha256": "b6c3874e9f33d28f14b184928bcf367fdd6d595520bf005b46c489c400466bd4",
+  "source": "reports/_FINAL/E3/seed43/S3/B2-FA_epoch_08.pt"
+ },
+ "MSF-FA_s43.pt": {
+  "model": "MSF-FA",
+  "seed": 43,
+  "epoch": 8,
+  "sha256": "5a6d9d232a12d4f6ebfed3ed650e3547c232ecbd553d4a64a1eb3cacde20f57b",
+  "source": "reports/_FINAL/E3/seed43/S3/MSF-FA_epoch_08.pt"
+ },
+ "B2-FA_s44.pt": {
+  "model": "B2-FA",
+  "seed": 44,
+  "epoch": 7,
+  "sha256": "3a9e51704e95589971b8c4f410e4c59e5dc384249661b94310d7a9750465d720",
+  "source": "reports/_FINAL/E3/seed44/S3/B2-FA_epoch_07.pt"
+ },
+ "MSF-FA_s44.pt": {
+  "model": "MSF-FA",
+  "seed": 44,
+  "epoch": 8,
+  "sha256": "109d1041387dcbe55a7b4e1245daee587488e84b48db83e21048299b760d61d9",
+  "source": "reports/_FINAL/E3/seed44/S3/MSF-FA_epoch_08.pt"
+ }
+}

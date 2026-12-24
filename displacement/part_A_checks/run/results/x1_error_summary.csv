@@ -1,0 +1,3 @@
+comparison,n_sets,max_relerr,median_relerr
+update vs stored EIDORS,26,1.8849012262382119e-13,1.0964915986395016e-13
+update vs direct Cholesky solve,136,2.2584960254719787e-13,1.2416173046806601e-13

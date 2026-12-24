@@ -8,7 +8,9 @@ reports/_PAPER/figures/
 *.pth
 *.mat
 !ref/j2c2_info.mat
+!displacement/part_A_checks/run/cem/cem_fixture.mat
 data/
 data_tok/
 runs/
 reports/_PAPER/source_data/
+displacement/paper_figures/out/

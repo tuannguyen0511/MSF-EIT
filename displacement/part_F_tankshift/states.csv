@@ -1,0 +1,47 @@
+batch,order,state,displaced,electrode_13,copper_cylinder,rods
+A,1,A_bg_N_norods,none,connected,none,slot rods only
+A,2,A_bg_N_r1,none,connected,none,slot rods and second rods
+A,3,A_bg_E2_r1,E2,connected,none,slot rods and second rods
+A,4,A_bg_E7_r1,E7,connected,none,slot rods and second rods
+A,5,A_bg_E11_r1,E11,connected,none,slot rods and second rods
+A,6,A_bg_E15_r1,E15,connected,none,slot rods and second rods
+A,7,A_bg_E2_E11_r1,E2 E11,connected,none,slot rods and second rods
+A,8,A_bg_all4_r1,E2 E7 E11 E15,connected,none,slot rods and second rods
+A,9,A_bg_N_r2,none,connected,none,slot rods and second rods
+A,10,A_bg_E2_r2,E2,connected,none,slot rods and second rods
+A,11,A_bg_E7_r2,E7,connected,none,slot rods and second rods
+A,12,A_bg_E11_r2,E11,connected,none,slot rods and second rods
+A,13,A_bg_E15_r2,E15,connected,none,slot rods and second rods
+A,14,A_bg_E2_E11_r2,E2 E11,connected,none,slot rods and second rods
+A,15,A_bg_all4_r2,E2 E7 E11 E15,connected,none,slot rods and second rods
+A,16,A_bg_all4_det13,E2 E7 E11 E15,disconnected,none,slot rods and second rods
+A,17,A_P3_N,none,connected,45 mm,slot rods and second rods
+A,18,A_P3_E7,E7,connected,45 mm,slot rods and second rods
+A,19,A_P3_E2_E11,E2 E11,connected,45 mm,slot rods and second rods
+A,20,A_P3_all4,E2 E7 E11 E15,connected,45 mm,slot rods and second rods
+A,21,A_bg_E2_single,E2,connected,none,slot rod of E2 removed
+A,22,A_bg_E7_single,E7,connected,none,slot rod of E7 removed
+A,23,A_bg_N_end,none,connected,none,slot rods and second rods
+B,24,B_bg_N_norods,none,connected,none,slot rods only
+B,25,B_bg_N_r1,none,connected,none,slot rods and second rods
+B,26,B_bg_E2_r1,E2,connected,none,slot rods and second rods
+B,27,B_bg_E7_r1,E7,connected,none,slot rods and second rods
+B,28,B_bg_E11_r1,E11,connected,none,slot rods and second rods
+B,29,B_bg_E15_r1,E15,connected,none,slot rods and second rods
+B,30,B_bg_E2_E11_r1,E2 E11,connected,none,slot rods and second rods
+B,31,B_bg_all4_r1,E2 E7 E11 E15,connected,none,slot rods and second rods
+B,32,B_bg_N_r2,none,connected,none,slot rods and second rods
+B,33,B_bg_E2_r2,E2,connected,none,slot rods and second rods
+B,34,B_bg_E7_r2,E7,connected,none,slot rods and second rods
+B,35,B_bg_E11_r2,E11,connected,none,slot rods and second rods
+B,36,B_bg_E15_r2,E15,connected,none,slot rods and second rods
+B,37,B_bg_E2_E11_r2,E2 E11,connected,none,slot rods and second rods
+B,38,B_bg_all4_r2,E2 E7 E11 E15,connected,none,slot rods and second rods
+B,39,B_bg_all4_det13,E2 E7 E11 E15,disconnected,none,slot rods and second rods
+B,40,B_P3_N,none,connected,45 mm,slot rods and second rods
+B,41,B_P3_E7,E7,connected,45 mm,slot rods and second rods
+B,42,B_P3_E2_E11,E2 E11,connected,45 mm,slot rods and second rods
+B,43,B_P3_all4,E2 E7 E11 E15,connected,45 mm,slot rods and second rods
+B,44,B_bg_E2_single,E2,connected,none,slot rod of E2 removed
+B,45,B_bg_E7_single,E7,connected,none,slot rod of E7 removed
+B,46,B_bg_N_end,none,connected,none,slot rods and second rods
