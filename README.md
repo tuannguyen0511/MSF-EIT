@@ -16,7 +16,7 @@ trained with displaced electrodes, and the saline-tank measurements. The KIT4 an
 Deng evaluations below belong to an earlier stage and are not part of that paper.
 
 The repository holds code and aggregate results only. It contains no
-measurement data, no generated simulation data and no trained weights
+measurement data, no simulated training or test sets and no trained weights
 (see [Data availability](#data-availability)).
 
 ## Repository layout
@@ -146,6 +146,7 @@ hash of the earlier file is still recorded in the evaluation registry
 
 ## Citation
 
+Version 1.0.0 is archived on Zenodo: https://doi.org/10.5281/zenodo.25628960.
 See `CITATION.cff`. Please also cite the KIT4 and Deng datasets if you use them.
 
 ## License

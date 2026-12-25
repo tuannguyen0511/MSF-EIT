@@ -1,9 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this software, cite this repository and the associated article when published."
-title: "MSF-EIT: fault-aware learned EIT with arbitrary failed electrodes"
+title: "MSF-EIT: code and result tables for electrical impedance tomography with displaced and detached electrodes"
 authors:
   - family-names: "Nguyen Diep"
     given-names: "Quoc Tuan"
 version: 1.0.0
+date-released: 2026-12-25
+doi: 10.5281/zenodo.25628960
 repository-code: "https://github.com/tuannguyen0511/MSF-EIT"
 license: MIT
