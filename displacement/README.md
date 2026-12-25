@@ -8,16 +8,16 @@ because the scripts find each other by relative path.
 
 | Folder | Contents | Paper |
 |---|---|---|
-| `part_A_checks/` | Low-rank operator update, chance levels on the limb phantom, equivalence at two detached electrodes, complete electrode model | supplementary tables S1, S3 to S6, S13, S14 |
-| `part_B_tank/` | Saline tank with fixed electrodes and disconnected leads; `runtime/` runs GN, B2-FA and MSF-FA for any fault set | section 3.3, table S2, values of figure S7 |
-| `part_C_newtest/` | Python generator of the limb-like cases, second F2 test set, displaced electrodes without retraining | tables S8, S9 and S23 |
+| `part_A_checks/` | Low-rank operator update, chance levels on the limb phantom, equivalence at two detached electrodes, complete electrode model | supplementary tables S7 and S15 to S17 |
+| `part_B_tank/` | Saline tank with fixed electrodes and disconnected leads; `runtime/` runs GN, B2-FA and MSF-FA for any fault set | section 3.3, values of figure S2 |
+| `part_C_newtest/` | Python generator of the limb-like cases, second F2 test set, displaced electrodes without retraining | table S1 |
 | `part_D_geometry/` | Training with displaced electrodes: MSF-geo, MSF-nom, B2-geo, B2-nom, ZF | supplement, section on images with displaced electrodes |
-| `part_E_selfcal/` | Estimation of the electrode angles (ridge and model-based), estimation test | sections 3.1, 3.3 and 3.4, table 4, tables S10, S11, S24 and S25 |
-| `part_F_tankshift/` | Saline tank with electrodes displaced by stated distances | section 3.3, table 3, figure 4, tables S18 and S19 |
-| `part_G_corrshift/` | Neighbouring electrodes displaced together, without retraining | sections 3.2 and 3.4, tables S20 to S22 |
-| `part_H_checks/` | Assumption test (rotation, ellipses, fat layers, noise), joint estimate of angles and conductivity, network ZF-ref | sections 3.1, 3.2 and 3.4, tables S26 and S27 |
-| `part_I_refnets/` | Networks that also read the reference voltages (B2-nom-ref, B2-geo-ref), reference-voltage test, their images of the tank | sections 3.4 and 3.5, figure 5, tables S28 to S30 |
-| `paper_figures/` | `figures.py`: figures 1 to 5 and S13 | |
+| `part_E_selfcal/` | Estimation of the electrode angles (ridge and model-based), estimation test | sections 3.1, 3.3 and 3.4, table 4, tables S2, S5 and S8 |
+| `part_F_tankshift/` | Saline tank with electrodes displaced by stated distances | section 3.3, table 3, figure 4, tables S6 and S13 |
+| `part_G_corrshift/` | Neighbouring electrodes displaced together, without retraining | sections 3.2 and 3.4, tables S4 and S9 |
+| `part_H_checks/` | Assumption test (rotation, ellipses, fat layers, noise), joint estimate of angles and conductivity, network ZF-ref | sections 3.1, 3.2 and 3.4, tables S3 and S10 |
+| `part_I_refnets/` | Networks that also read the reference voltages (B2-nom-ref, B2-geo-ref), reference-voltage test, their images of the tank | sections 3.4 and 3.5, figure 5, tables S11, S12 and S14 |
+| `paper_figures/` | `figures.py`: figures 1 to 5 and S3 | |
 
 The estimators are in `part_E_selfcal/code/base.py`: `Est.ridge`, `Est.model`
 and `disk_log`, the voltages of a homogeneous disk with point electrodes. The
@@ -62,7 +62,7 @@ The steps below need the weights of MSF-FA and B2-FA (seeds 42 to 44) in
    about 7 hours. `PARTD_TINY=1` gives a small trial.
 3. `part_E_selfcal/code`: `python gen_e.py`, then `python run_e.py` (test, tank,
    summary). `dev*.py` hold the choice of the constants on validation data.
-   `example_e.py` makes the data of figure S13.
+   `example_e.py` makes the data of figure S3.
 4. `part_F_tankshift/code`: `python analyse_f.py`, `python images_msf.py`,
    `python sens_spacing.py`. `qc*.py` are the quality checks made before any
    angle was estimated, `sign_check.py` the check of the direction convention.

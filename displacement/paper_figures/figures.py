@@ -1,4 +1,4 @@
-"""Figures 1 to 5 and S13 of the paper from the stored results: python figures.py fig1 fig2 fig3 fig4 fig5 examples"""
+"""Figures 1 to 5 and S3 of the paper from the stored results: python figures.py fig1 fig2 fig3 fig4 fig5 examples"""
 import sys, glob
 from pathlib import Path
 import matplotlib as mpl; mpl.use("Agg")
@@ -90,7 +90,7 @@ def fig5():
     for j, (b, s) in enumerate(O): p0, p1 = t[b, s, "B2-nom-ref", "nominal"], t[b, s, "B2-geo-ref", "ridge"]; a.plot([j + (j > 2) * .5] * 2, [p0, p1], color="#C3CAD5", lw=1, zorder=1); a.plot(j + (j > 2) * .5, p0, "x", color=R, ms=4.5, mew=1.2); a.plot(j + (j > 2) * .5, p1, "s", color=G, ms=4); print(b, s, round(p0, 2), round(p1, 2))
     a.set(xticks=[0, 1, 2, 3.5, 4.5, 5.5], xticklabels=["1", "2", "4", "1", "2", "4"], xlabel="Displaced electrodes", ylabel="Position error (mm)", ylim=(0, 3.4)); a.text(1, 3.1, "batch A", ha="center", size=7); a.text(4.5, 3.1, "batch B", ha="center", size=7); title(a, "(c) Saline tank"); save(fig, "Fig5_images")
 def examples():
-    """Figure S13."""
+    """Figure S3."""
     sys.path.insert(0, str(ROOT / "part_D_geometry/code")); import cfg
     from msf_runtime import Runtime
     z = np.load(E / "example.npz"); rt = Runtime(ROOT / "part_B_tank/checkpoints", device="cpu", threads=4); th0 = rt.angles; disk = z["DISK"].astype(bool); n = 64; xy = (np.arange(n) + .5) * 2 / n - 1
@@ -110,5 +110,5 @@ def examples():
                 else: a.plot(1.07 * np.cos(q[i]), 1.07 * np.sin(q[i]), "o", color=K, ms=1.6)
             if r == 0: a.set_title(l, size=7.5, pad=2)
             if j == 0: a.text(-1.33, 0, ("Lower quartile", "Median", "Upper quartile")[r], rotation=90, ha="center", va="center", size=7.5)
-    cax = fig.add_axes([.42, .06, .28, .014]); cb = fig.colorbar(h, cax=cax, orientation="horizontal", ticks=[-1, 0, 1]); cb.ax.tick_params(labelsize=7, length=2); cb.outline.set_linewidth(.6); fig.text(.41, .066, "Normalized conductivity change", ha="right", va="center"); save(fig, "FigS13_examples")
+    cax = fig.add_axes([.42, .06, .28, .014]); cb = fig.colorbar(h, cax=cax, orientation="horizontal", ticks=[-1, 0, 1]); cb.ax.tick_params(labelsize=7, length=2); cb.outline.set_linewidth(.6); fig.text(.41, .066, "Normalized conductivity change", ha="right", va="center"); save(fig, "FigS3_examples")
 for f in sys.argv[1:]: globals()[f]()
