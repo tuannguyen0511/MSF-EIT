@@ -1,20 +1,23 @@
 # Detached and displaced electrodes
 
-Code and aggregate results for the paper *Limb electrical impedance tomography
-with detached and displaced electrodes: estimating the electrode angles from
-the reference frame*. The base models (MSF-FA, B2-FA) come from the code in the
+Code and aggregate results for the paper *Estimating electrode angles from a
+single reference frame in electrical impedance tomography with displaced and
+detached electrodes*. The base models (MSF-FA, B2-FA) come from the code in the
 rest of this repository. The folders keep the names used during the work,
 because the scripts find each other by relative path.
 
 | Folder | Contents | Paper |
 |---|---|---|
 | `part_A_checks/` | Low-rank operator update, chance levels on the limb phantom, equivalence at two detached electrodes, complete electrode model | supplementary tables S1, S3 to S6, S13, S14 |
-| `part_B_tank/` | Saline tank with fixed electrodes and disconnected leads; `runtime/` runs GN, B2-FA and MSF-FA for any fault set | section 3.5, table S2, values of figure S7 |
-| `part_C_newtest/` | Python generator of the F2 cases, second F2 test set, displaced electrodes without retraining | table 3, tables S8 and S9 |
-| `part_D_geometry/` | Training with displaced electrodes: MSF-geo, MSF-nom, B2-geo, B2-nom, ZF | section 3.2 |
-| `part_E_selfcal/` | Estimation of the electrode angles (ridge and model-based) and image quality with the estimates | sections 3.3 to 3.5, tables 4 to 6, S10 and S11 |
-| `part_F_tankshift/` | Saline tank with electrodes displaced by stated distances | section 3.5, figure 7, tables S18 and S19 |
-| `paper_figures/` | `figs_simulation.py` (figures 1, 4, 5, 6), `fig_tank_displacement.py` (figure 7) | |
+| `part_B_tank/` | Saline tank with fixed electrodes and disconnected leads; `runtime/` runs GN, B2-FA and MSF-FA for any fault set | section 3.3, table S2, values of figure S7 |
+| `part_C_newtest/` | Python generator of the limb-like cases, second F2 test set, displaced electrodes without retraining | tables S8, S9 and S23 |
+| `part_D_geometry/` | Training with displaced electrodes: MSF-geo, MSF-nom, B2-geo, B2-nom, ZF | supplement, section on images with displaced electrodes |
+| `part_E_selfcal/` | Estimation of the electrode angles (ridge and model-based), estimation test | sections 3.1, 3.3 and 3.4, table 4, tables S10, S11, S24 and S25 |
+| `part_F_tankshift/` | Saline tank with electrodes displaced by stated distances | section 3.3, table 3, figure 4, tables S18 and S19 |
+| `part_G_corrshift/` | Neighbouring electrodes displaced together, without retraining | sections 3.2 and 3.4, tables S20 to S22 |
+| `part_H_checks/` | Assumption test (rotation, ellipses, fat layers, noise), joint estimate of angles and conductivity, network ZF-ref | sections 3.1, 3.2 and 3.4, tables S26 and S27 |
+| `part_I_refnets/` | Networks that also read the reference voltages (B2-nom-ref, B2-geo-ref), reference-voltage test, their images of the tank | sections 3.4 and 3.5, figure 5, tables S28 to S30 |
+| `paper_figures/` | `figures.py`: figures 1 to 5 and S13 | |
 
 The estimators are in `part_E_selfcal/code/base.py`: `Est.ridge`, `Est.model`
 and `disk_log`, the voltages of a homogeneous disk with point electrodes. The
@@ -24,22 +27,23 @@ Jacobian for any electrode angles is `Ops.Jac` in `part_D_geometry/code/ops.py`.
 
 The `requirements.txt` of the repository. The results were computed with Python
 3.11.9, NumPy 2.4.6, SciPy 1.17.1 and PyTorch 2.11.0 (CUDA 12.8) on Windows 11
-with an NVIDIA GeForce RTX 5090. Parts C to F need a CUDA GPU, except
+with an NVIDIA GeForce RTX 5090. Parts C to I need a CUDA GPU, except
 `gen.py`, `evalc_cpu.py`, `agg_cpu.py` and the scripts listed next. `Ops` in
-part D and `evalc.py` read `ref/j2c2_info.mat` of this repository from GitHub.
+part D and `evalc.py` read `ref/j2c2_info.mat` of this repository from GitHub;
+the test scripts of part I read the local copy.
 
 ## What runs without data or weights
 
 Run from this folder:
 
 ```bash
-python part_F_tankshift/code/paper_values.py       # numbers of section 3.5 from the result tables
-python paper_figures/fig_tank_displacement.py      # figure 7
-python paper_figures/figs_simulation.py fig1 fig6  # figures 1 and 6
+python part_F_tankshift/code/paper_values.py       # numbers of the displaced tank from the result tables
+python paper_figures/figures.py fig1 fig2 fig3 fig4 fig5 examples
 cd part_C_newtest && python gen.py 40              # 40 new F2 cases, with a check against EIDORS voltages
 ```
 
-Figures are written to `paper_figures/out/`.
+Figures are written to `paper_figures/out/`. Panel (c) of figure 2 needs the
+per-case scores of part E and is left empty without them.
 
 ## Full sequence
 
@@ -58,12 +62,21 @@ The steps below need the weights of MSF-FA and B2-FA (seeds 42 to 44) in
    about 7 hours. `PARTD_TINY=1` gives a small trial.
 3. `part_E_selfcal/code`: `python gen_e.py`, then `python run_e.py` (test, tank,
    summary). `dev*.py` hold the choice of the constants on validation data.
-   `example_e.py` makes the data of figure 6.
+   `example_e.py` makes the data of figure S13.
 4. `part_F_tankshift/code`: `python analyse_f.py`, `python images_msf.py`,
    `python sens_spacing.py`. `qc*.py` are the quality checks made before any
    angle was estimated, `sign_check.py` the check of the direction convention.
+5. `part_G_corrshift/code`: `python gen_g.py gate` (needs the output of
+   `gen_e.py`), `python gen_g.py test`, `python test_g.py test`, `python agg_g.py`.
+6. `part_H_checks/code`: `python gen_h.py test`, `python train_h.py` (network
+   ZF-ref, three seeds), `python tune_joint.py` (constants of the joint
+   estimator; the chosen values are in `joint_constants.json`),
+   `python test_h.py test`, `python agg_h.py`, `python tank_h.py`.
+7. `part_I_refnets/code`: `python gen_i.py test`, `python train_i.py` (needs the
+   training arrays of part D), `python test_i.py test`, `python agg_i.py`,
+   `python tank_i.py`, `python agg_tank_i.py`.
 
-`run_all.py` and `run_e.py` use Windows calls to keep the computer awake.
+`run_all.py`, `run_e.py` and the test scripts of parts G to I use Windows calls to keep the computer awake.
 
 ## Tank with displaced electrodes
 

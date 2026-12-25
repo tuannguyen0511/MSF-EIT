@@ -649,7 +649,6 @@ def m2_run(root:Path,by96:dict,table:list[str]) -> None:
         'without the excluded BSA 5%, 100 kHz FD image. Do not synthesize or backfill it.',
         'If an observed Hit mismatch count exceeds 10, the corresponding strict disagreement gate fails.',
         'Director must authorize how missing rows should be handled before declaring M2 fully approved.',
-        'FD 80–100 kHz is outside the hardware amplifier range, even where included for paper reproduction.',
         '',
     ]
     content=make_report_m1(root,table).replace('## M2 status\n\nPending read-only evaluation of frozen 35 FD GN images. No model execution.\n\n','\n'.join(summary))

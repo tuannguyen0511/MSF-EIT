@@ -1,0 +1,883 @@
+set,arm,seed,faults,metric,mean
+circle_D0,B2-geo ridge,42,0,D_mask,0.8220632774122659
+circle_D0,B2-geo-ref ridge,42,0,D_mask,0.872056016981431
+circle_D0,B2-geo-ref true,42,0,D_mask,0.8722224475132059
+circle_D0,B2-nom,42,0,D_mask,0.8166201855835827
+circle_D0,B2-nom-ref,42,0,D_mask,0.8678039808200609
+circle_D0,MSF-nom,42,0,D_mask,0.8222850892048011
+circle_D0,ZF-ref,42,0,D_mask,0.8583519573554441
+circle_D0,B2-geo ridge,43,0,D_mask,0.8216512077764655
+circle_D0,B2-geo-ref ridge,43,0,D_mask,0.8739829354884683
+circle_D0,B2-geo-ref true,43,0,D_mask,0.8742175680881714
+circle_D0,B2-nom,43,0,D_mask,0.8150756525683532
+circle_D0,B2-nom-ref,43,0,D_mask,0.86878076837407
+circle_D0,MSF-nom,43,0,D_mask,0.8215021203028782
+circle_D0,ZF-ref,43,0,D_mask,0.8593355258354499
+circle_D0,B2-geo ridge,44,0,D_mask,0.82363428393121
+circle_D0,B2-geo-ref ridge,44,0,D_mask,0.8734200307104681
+circle_D0,B2-geo-ref true,44,0,D_mask,0.8731642791623302
+circle_D0,B2-nom,44,0,D_mask,0.8174197260029076
+circle_D0,B2-nom-ref,44,0,D_mask,0.86838822454261
+circle_D0,MSF-nom,44,0,D_mask,0.8196981016290296
+circle_D0,ZF-ref,44,0,D_mask,0.8598706813647018
+circle_D0,B2-geo ridge,42,0,D_inclusion,0.7160926659298704
+circle_D0,B2-geo-ref ridge,42,0,D_inclusion,0.7848439818995538
+circle_D0,B2-geo-ref true,42,0,D_inclusion,0.7841846570858669
+circle_D0,B2-nom,42,0,D_inclusion,0.7053498563917631
+circle_D0,B2-nom-ref,42,0,D_inclusion,0.7788255458514083
+circle_D0,MSF-nom,42,0,D_inclusion,0.7110494044305811
+circle_D0,ZF-ref,42,0,D_inclusion,0.7588876701598978
+circle_D0,B2-geo ridge,43,0,D_inclusion,0.713966401040034
+circle_D0,B2-geo-ref ridge,43,0,D_inclusion,0.785131427853043
+circle_D0,B2-geo-ref true,43,0,D_inclusion,0.7847617961993162
+circle_D0,B2-nom,43,0,D_inclusion,0.7017127721733384
+circle_D0,B2-nom-ref,43,0,D_inclusion,0.7802143315899084
+circle_D0,MSF-nom,43,0,D_inclusion,0.7116298814416296
+circle_D0,ZF-ref,43,0,D_inclusion,0.7603500028968552
+circle_D0,B2-geo ridge,44,0,D_inclusion,0.7136269498225953
+circle_D0,B2-geo-ref ridge,44,0,D_inclusion,0.7856424503223622
+circle_D0,B2-geo-ref true,44,0,D_inclusion,0.784601341696036
+circle_D0,B2-nom,44,0,D_inclusion,0.7038587305285415
+circle_D0,B2-nom-ref,44,0,D_inclusion,0.7814208891649407
+circle_D0,MSF-nom,44,0,D_inclusion,0.7085378533098301
+circle_D0,ZF-ref,44,0,D_inclusion,0.7601462673920819
+circle_D0,B2-geo ridge,42,1,D_mask,0.779963840546712
+circle_D0,B2-geo-ref ridge,42,1,D_mask,0.8399282490091121
+circle_D0,B2-geo-ref true,42,1,D_mask,0.8396735208125442
+circle_D0,B2-nom,42,1,D_mask,0.7742145906515879
+circle_D0,B2-nom-ref,42,1,D_mask,0.8365481896851924
+circle_D0,MSF-nom,42,1,D_mask,0.7836102404156823
+circle_D0,ZF-ref,42,1,D_mask,0.8245622374574777
+circle_D0,B2-geo ridge,43,1,D_mask,0.7795881192083005
+circle_D0,B2-geo-ref ridge,43,1,D_mask,0.8422857578768098
+circle_D0,B2-geo-ref true,43,1,D_mask,0.8418348802527013
+circle_D0,B2-nom,43,1,D_mask,0.773025823843145
+circle_D0,B2-nom-ref,43,1,D_mask,0.8372863034881264
+circle_D0,MSF-nom,43,1,D_mask,0.7849754581431373
+circle_D0,ZF-ref,43,1,D_mask,0.8263497548745515
+circle_D0,B2-geo ridge,44,1,D_mask,0.7807705559794647
+circle_D0,B2-geo-ref ridge,44,1,D_mask,0.84098028133637
+circle_D0,B2-geo-ref true,44,1,D_mask,0.8406294515991914
+circle_D0,B2-nom,44,1,D_mask,0.7748833826253986
+circle_D0,B2-nom-ref,44,1,D_mask,0.8374071860076638
+circle_D0,MSF-nom,44,1,D_mask,0.7826124809922769
+circle_D0,ZF-ref,44,1,D_mask,0.8260607505370731
+circle_D0,B2-geo ridge,42,1,D_inclusion,0.6397824390754098
+circle_D0,B2-geo-ref ridge,42,1,D_inclusion,0.7215562154501756
+circle_D0,B2-geo-ref true,42,1,D_inclusion,0.7209994055803333
+circle_D0,B2-nom,42,1,D_inclusion,0.6262190922551932
+circle_D0,B2-nom-ref,42,1,D_inclusion,0.7139337354227063
+circle_D0,MSF-nom,42,1,D_inclusion,0.6418901295336036
+circle_D0,ZF-ref,42,1,D_inclusion,0.6930520414968611
+circle_D0,B2-geo ridge,43,1,D_inclusion,0.6377378510461122
+circle_D0,B2-geo-ref ridge,43,1,D_inclusion,0.7228648775951473
+circle_D0,B2-geo-ref true,43,1,D_inclusion,0.7222091859501742
+circle_D0,B2-nom,43,1,D_inclusion,0.6220385685076546
+circle_D0,B2-nom-ref,43,1,D_inclusion,0.7144072278236454
+circle_D0,MSF-nom,43,1,D_inclusion,0.6433604153609258
+circle_D0,ZF-ref,43,1,D_inclusion,0.6954489114521717
+circle_D0,B2-geo ridge,44,1,D_inclusion,0.6394236382758534
+circle_D0,B2-geo-ref ridge,44,1,D_inclusion,0.7220813909073819
+circle_D0,B2-geo-ref true,44,1,D_inclusion,0.7211928462849931
+circle_D0,B2-nom,44,1,D_inclusion,0.6246654369399217
+circle_D0,B2-nom-ref,44,1,D_inclusion,0.716787714335713
+circle_D0,MSF-nom,44,1,D_inclusion,0.6396479456388164
+circle_D0,ZF-ref,44,1,D_inclusion,0.6955152918817373
+circle_D0,B2-geo ridge,42,2,D_mask,0.727800748426108
+circle_D0,B2-geo-ref ridge,42,2,D_mask,0.8008507744980334
+circle_D0,B2-geo-ref true,42,2,D_mask,0.800688283320592
+circle_D0,B2-nom,42,2,D_mask,0.7224782018707869
+circle_D0,B2-nom-ref,42,2,D_mask,0.7970026731842939
+circle_D0,MSF-nom,42,2,D_mask,0.7355135698468146
+circle_D0,ZF-ref,42,2,D_mask,0.7750713736412567
+circle_D0,B2-geo ridge,43,2,D_mask,0.729032188578534
+circle_D0,B2-geo-ref ridge,43,2,D_mask,0.8025062848781527
+circle_D0,B2-geo-ref true,43,2,D_mask,0.8020588320678412
+circle_D0,B2-nom,43,2,D_mask,0.7199047238990872
+circle_D0,B2-nom-ref,43,2,D_mask,0.7963689781659489
+circle_D0,MSF-nom,43,2,D_mask,0.7371871145949899
+circle_D0,ZF-ref,43,2,D_mask,0.7750340090732338
+circle_D0,B2-geo ridge,44,2,D_mask,0.7302197746982682
+circle_D0,B2-geo-ref ridge,44,2,D_mask,0.8002204642371437
+circle_D0,B2-geo-ref true,44,2,D_mask,0.8002544525867521
+circle_D0,B2-nom,44,2,D_mask,0.7234555478512625
+circle_D0,B2-nom-ref,44,2,D_mask,0.7971477014087562
+circle_D0,MSF-nom,44,2,D_mask,0.7334481359364964
+circle_D0,ZF-ref,44,2,D_mask,0.778009689738952
+circle_D0,B2-geo ridge,42,2,D_inclusion,0.5575296537541646
+circle_D0,B2-geo-ref ridge,42,2,D_inclusion,0.6494245611622226
+circle_D0,B2-geo-ref true,42,2,D_inclusion,0.648843266149591
+circle_D0,B2-nom,42,2,D_inclusion,0.5417784776539033
+circle_D0,B2-nom-ref,42,2,D_inclusion,0.641576523162436
+circle_D0,MSF-nom,42,2,D_inclusion,0.557260625074621
+circle_D0,ZF-ref,42,2,D_inclusion,0.6037839803790774
+circle_D0,B2-geo ridge,43,2,D_inclusion,0.555949904704271
+circle_D0,B2-geo-ref ridge,43,2,D_inclusion,0.6502207385110023
+circle_D0,B2-geo-ref true,43,2,D_inclusion,0.648925555926007
+circle_D0,B2-nom,43,2,D_inclusion,0.534477670314318
+circle_D0,B2-nom-ref,43,2,D_inclusion,0.6418117288821659
+circle_D0,MSF-nom,43,2,D_inclusion,0.5590116725646274
+circle_D0,ZF-ref,43,2,D_inclusion,0.6067800725136846
+circle_D0,B2-geo ridge,44,2,D_inclusion,0.557008378574595
+circle_D0,B2-geo-ref ridge,44,2,D_inclusion,0.6477449766422106
+circle_D0,B2-geo-ref true,44,2,D_inclusion,0.6477926587254804
+circle_D0,B2-nom,44,2,D_inclusion,0.5381509816298193
+circle_D0,B2-nom-ref,44,2,D_inclusion,0.6430136814357903
+circle_D0,MSF-nom,44,2,D_inclusion,0.55425458115493
+circle_D0,ZF-ref,44,2,D_inclusion,0.6088053643942093
+circle_D2,B2-geo ridge,42,0,D_mask,0.8202775846525093
+circle_D2,B2-geo-ref ridge,42,0,D_mask,0.8677213041679358
+circle_D2,B2-geo-ref true,42,0,D_mask,0.8691522597148417
+circle_D2,B2-nom,42,0,D_mask,0.8102098122493125
+circle_D2,B2-nom-ref,42,0,D_mask,0.862286961253707
+circle_D2,MSF-nom,42,0,D_mask,0.8168443569289243
+circle_D2,ZF-ref,42,0,D_mask,0.854390248341985
+circle_D2,B2-geo ridge,43,0,D_mask,0.8205981615097169
+circle_D2,B2-geo-ref ridge,43,0,D_mask,0.8697744937306767
+circle_D2,B2-geo-ref true,43,0,D_mask,0.8710345154433464
+circle_D2,B2-nom,43,0,D_mask,0.8090496193287113
+circle_D2,B2-nom-ref,43,0,D_mask,0.86307786361297
+circle_D2,MSF-nom,43,0,D_mask,0.8179338820323871
+circle_D2,ZF-ref,43,0,D_mask,0.8551244489641049
+circle_D2,B2-geo ridge,44,0,D_mask,0.8214507973910203
+circle_D2,B2-geo-ref ridge,44,0,D_mask,0.8690690979248843
+circle_D2,B2-geo-ref true,44,0,D_mask,0.870255717747054
+circle_D2,B2-nom,44,0,D_mask,0.8104710581790507
+circle_D2,B2-nom-ref,44,0,D_mask,0.8619405597500799
+circle_D2,MSF-nom,44,0,D_mask,0.8154619265482868
+circle_D2,ZF-ref,44,0,D_mask,0.8555859874953867
+circle_D2,B2-geo ridge,42,0,D_inclusion,0.7116826772562928
+circle_D2,B2-geo-ref ridge,42,0,D_inclusion,0.7783456714535764
+circle_D2,B2-geo-ref true,42,0,D_inclusion,0.7805636684212316
+circle_D2,B2-nom,42,0,D_inclusion,0.6937327508104657
+circle_D2,B2-nom-ref,42,0,D_inclusion,0.7674763381896772
+circle_D2,MSF-nom,42,0,D_inclusion,0.7020871330770382
+circle_D2,ZF-ref,42,0,D_inclusion,0.7521206191474833
+circle_D2,B2-geo ridge,43,0,D_inclusion,0.7102366980254216
+circle_D2,B2-geo-ref ridge,43,0,D_inclusion,0.7799604774761665
+circle_D2,B2-geo-ref true,43,0,D_inclusion,0.7819854449579628
+circle_D2,B2-nom,43,0,D_inclusion,0.68959285555455
+circle_D2,B2-nom-ref,43,0,D_inclusion,0.7687152217156112
+circle_D2,MSF-nom,43,0,D_inclusion,0.7022286155039345
+circle_D2,ZF-ref,43,0,D_inclusion,0.7536153429238854
+circle_D2,B2-geo ridge,44,0,D_inclusion,0.7099797977090738
+circle_D2,B2-geo-ref ridge,44,0,D_inclusion,0.7796263784818048
+circle_D2,B2-geo-ref true,44,0,D_inclusion,0.781525691981076
+circle_D2,B2-nom,44,0,D_inclusion,0.691403690630313
+circle_D2,B2-nom-ref,44,0,D_inclusion,0.7697948073910765
+circle_D2,MSF-nom,44,0,D_inclusion,0.6991266636916879
+circle_D2,ZF-ref,44,0,D_inclusion,0.7532952672707923
+circle_D2,B2-geo ridge,42,1,D_mask,0.7782284527090287
+circle_D2,B2-geo-ref ridge,42,1,D_mask,0.8362345263497227
+circle_D2,B2-geo-ref true,42,1,D_mask,0.8370332185075817
+circle_D2,B2-nom,42,1,D_mask,0.7665887512761981
+circle_D2,B2-nom-ref,42,1,D_mask,0.8298602805595013
+circle_D2,MSF-nom,42,1,D_mask,0.7764775674762475
+circle_D2,ZF-ref,42,1,D_mask,0.8201121317914244
+circle_D2,B2-geo ridge,43,1,D_mask,0.7779392842071231
+circle_D2,B2-geo-ref ridge,43,1,D_mask,0.8383601907122777
+circle_D2,B2-geo-ref true,43,1,D_mask,0.8388058099479887
+circle_D2,B2-nom,43,1,D_mask,0.7654837677343123
+circle_D2,B2-nom-ref,43,1,D_mask,0.8310427504718119
+circle_D2,MSF-nom,43,1,D_mask,0.7774090690107064
+circle_D2,ZF-ref,43,1,D_mask,0.8210301455043625
+circle_D2,B2-geo ridge,44,1,D_mask,0.7792820380616349
+circle_D2,B2-geo-ref ridge,44,1,D_mask,0.8372922510012053
+circle_D2,B2-geo-ref true,44,1,D_mask,0.8380415789793726
+circle_D2,B2-nom,44,1,D_mask,0.7678279017002906
+circle_D2,B2-nom-ref,44,1,D_mask,0.8311647693218531
+circle_D2,MSF-nom,44,1,D_mask,0.7757848477478736
+circle_D2,ZF-ref,44,1,D_mask,0.822113753838253
+circle_D2,B2-geo ridge,42,1,D_inclusion,0.6373823257634316
+circle_D2,B2-geo-ref ridge,42,1,D_inclusion,0.7170182543080549
+circle_D2,B2-geo-ref true,42,1,D_inclusion,0.7179812915434431
+circle_D2,B2-nom,42,1,D_inclusion,0.6134452650267218
+circle_D2,B2-nom-ref,42,1,D_inclusion,0.7034854632594216
+circle_D2,MSF-nom,42,1,D_inclusion,0.6279559055177792
+circle_D2,ZF-ref,42,1,D_inclusion,0.6857861622491636
+circle_D2,B2-geo ridge,43,1,D_inclusion,0.6351342341173988
+circle_D2,B2-geo-ref ridge,43,1,D_inclusion,0.718613890131166
+circle_D2,B2-geo-ref true,43,1,D_inclusion,0.7193290459082089
+circle_D2,B2-nom,43,1,D_inclusion,0.6091305891534978
+circle_D2,B2-nom-ref,43,1,D_inclusion,0.7042758486978778
+circle_D2,MSF-nom,43,1,D_inclusion,0.6291976111968337
+circle_D2,ZF-ref,43,1,D_inclusion,0.6877106143174472
+circle_D2,B2-geo ridge,44,1,D_inclusion,0.6365828040121659
+circle_D2,B2-geo-ref ridge,44,1,D_inclusion,0.7179695325175841
+circle_D2,B2-geo-ref true,44,1,D_inclusion,0.7187899383161784
+circle_D2,B2-nom,44,1,D_inclusion,0.6114739269017223
+circle_D2,B2-nom-ref,44,1,D_inclusion,0.7072162449325833
+circle_D2,MSF-nom,44,1,D_inclusion,0.6260718931373932
+circle_D2,ZF-ref,44,1,D_inclusion,0.6890531159338618
+circle_D2,B2-geo ridge,42,2,D_mask,0.7266173792997614
+circle_D2,B2-geo-ref ridge,42,2,D_mask,0.7977926365514834
+circle_D2,B2-geo-ref true,42,2,D_mask,0.7980970071223894
+circle_D2,B2-nom,42,2,D_mask,0.7160445992388068
+circle_D2,B2-nom-ref,42,2,D_mask,0.7909608133745394
+circle_D2,MSF-nom,42,2,D_mask,0.7265220250915688
+circle_D2,ZF-ref,42,2,D_mask,0.7694702300671856
+circle_D2,B2-geo ridge,43,2,D_mask,0.7276691752154573
+circle_D2,B2-geo-ref ridge,43,2,D_mask,0.7982455942570869
+circle_D2,B2-geo-ref true,43,2,D_mask,0.7990345035270456
+circle_D2,B2-nom,43,2,D_mask,0.714823664555215
+circle_D2,B2-nom-ref,43,2,D_mask,0.7910557719358714
+circle_D2,MSF-nom,43,2,D_mask,0.727225390985418
+circle_D2,ZF-ref,43,2,D_mask,0.7690028839899459
+circle_D2,B2-geo ridge,44,2,D_mask,0.7293932014266918
+circle_D2,B2-geo-ref ridge,44,2,D_mask,0.7964586978824449
+circle_D2,B2-geo-ref true,44,2,D_mask,0.797162680646554
+circle_D2,B2-nom,44,2,D_mask,0.7189385029977777
+circle_D2,B2-nom-ref,44,2,D_mask,0.7897595611620224
+circle_D2,MSF-nom,44,2,D_mask,0.7253270537878997
+circle_D2,ZF-ref,44,2,D_mask,0.7719611066752807
+circle_D2,B2-geo ridge,42,2,D_inclusion,0.5553310287866456
+circle_D2,B2-geo-ref ridge,42,2,D_inclusion,0.6454848969666571
+circle_D2,B2-geo-ref true,42,2,D_inclusion,0.6470349180135667
+circle_D2,B2-nom,42,2,D_inclusion,0.5299169885431412
+circle_D2,B2-nom-ref,42,2,D_inclusion,0.6326181311827301
+circle_D2,MSF-nom,42,2,D_inclusion,0.5419196012084574
+circle_D2,ZF-ref,42,2,D_inclusion,0.5964642077114414
+circle_D2,B2-geo ridge,43,2,D_inclusion,0.5534484074963272
+circle_D2,B2-geo-ref ridge,43,2,D_inclusion,0.6452680666240708
+circle_D2,B2-geo-ref true,43,2,D_inclusion,0.6473491534991491
+circle_D2,B2-nom,43,2,D_inclusion,0.5240454962050584
+circle_D2,B2-nom-ref,43,2,D_inclusion,0.6329958043871371
+circle_D2,MSF-nom,43,2,D_inclusion,0.5430426675259151
+circle_D2,ZF-ref,43,2,D_inclusion,0.5978705665647822
+circle_D2,B2-geo ridge,44,2,D_inclusion,0.5546626789456985
+circle_D2,B2-geo-ref ridge,44,2,D_inclusion,0.6443545968576234
+circle_D2,B2-geo-ref true,44,2,D_inclusion,0.6458914720137714
+circle_D2,B2-nom,44,2,D_inclusion,0.5274440018313519
+circle_D2,B2-nom-ref,44,2,D_inclusion,0.6327694723029832
+circle_D2,MSF-nom,44,2,D_inclusion,0.53930949967456
+circle_D2,ZF-ref,44,2,D_inclusion,0.6006252925845471
+circle_D4,B2-geo ridge,42,0,D_mask,0.8126422246436033
+circle_D4,B2-geo-ref ridge,42,0,D_mask,0.8585006844439151
+circle_D4,B2-geo-ref true,42,0,D_mask,0.8626237194366514
+circle_D4,B2-nom,42,0,D_mask,0.78975551477141
+circle_D4,B2-nom-ref,42,0,D_mask,0.8465993431173722
+circle_D4,MSF-nom,42,0,D_mask,0.8027425194221969
+circle_D4,ZF-ref,42,0,D_mask,0.841718889735315
+circle_D4,B2-geo ridge,43,0,D_mask,0.8130015809788184
+circle_D4,B2-geo-ref ridge,43,0,D_mask,0.8603762254456051
+circle_D4,B2-geo-ref true,43,0,D_mask,0.864158403950459
+circle_D4,B2-nom,43,0,D_mask,0.79040093144851
+circle_D4,B2-nom-ref,43,0,D_mask,0.8486212592035601
+circle_D4,MSF-nom,43,0,D_mask,0.8039352422572685
+circle_D4,ZF-ref,43,0,D_mask,0.8422653724103059
+circle_D4,B2-geo ridge,44,0,D_mask,0.8129857385198436
+circle_D4,B2-geo-ref ridge,44,0,D_mask,0.8584673149995256
+circle_D4,B2-geo-ref true,44,0,D_mask,0.8629288441589826
+circle_D4,B2-nom,44,0,D_mask,0.7898368443958295
+circle_D4,B2-nom-ref,44,0,D_mask,0.8451565232372007
+circle_D4,MSF-nom,44,0,D_mask,0.8013944021887485
+circle_D4,ZF-ref,44,0,D_mask,0.8442909808621862
+circle_D4,B2-geo ridge,42,0,D_inclusion,0.6990158294270659
+circle_D4,B2-geo-ref ridge,42,0,D_inclusion,0.7634717358089819
+circle_D4,B2-geo-ref true,42,0,D_inclusion,0.7703826383640681
+circle_D4,B2-nom,42,0,D_inclusion,0.6555371183053598
+circle_D4,B2-nom-ref,42,0,D_inclusion,0.7398632653610573
+circle_D4,MSF-nom,42,0,D_inclusion,0.6766917498719397
+circle_D4,ZF-ref,42,0,D_inclusion,0.7312034750024504
+circle_D4,B2-geo ridge,43,0,D_inclusion,0.6971982869996513
+circle_D4,B2-geo-ref ridge,43,0,D_inclusion,0.7653216887117438
+circle_D4,B2-geo-ref true,43,0,D_inclusion,0.7718251515848332
+circle_D4,B2-nom,43,0,D_inclusion,0.6519657992626582
+circle_D4,B2-nom-ref,43,0,D_inclusion,0.7433511991000241
+circle_D4,MSF-nom,43,0,D_inclusion,0.67734986495964
+circle_D4,ZF-ref,43,0,D_inclusion,0.7331409644325226
+circle_D4,B2-geo ridge,44,0,D_inclusion,0.6978027744555086
+circle_D4,B2-geo-ref ridge,44,0,D_inclusion,0.7640929219439816
+circle_D4,B2-geo-ref true,44,0,D_inclusion,0.7711150161683092
+circle_D4,B2-nom,44,0,D_inclusion,0.653089582802053
+circle_D4,B2-nom-ref,44,0,D_inclusion,0.7429702011692728
+circle_D4,MSF-nom,44,0,D_inclusion,0.6733494970826064
+circle_D4,ZF-ref,44,0,D_inclusion,0.7348734827306781
+circle_D4,B2-geo ridge,42,1,D_mask,0.7714986985719079
+circle_D4,B2-geo-ref ridge,42,1,D_mask,0.8263792459684782
+circle_D4,B2-geo-ref true,42,1,D_mask,0.8292149283784791
+circle_D4,B2-nom,42,1,D_mask,0.7448514462894998
+circle_D4,B2-nom-ref,42,1,D_mask,0.813918336738081
+circle_D4,MSF-nom,42,1,D_mask,0.7575440359562293
+circle_D4,ZF-ref,42,1,D_mask,0.8057378642686506
+circle_D4,B2-geo ridge,43,1,D_mask,0.7705537961067703
+circle_D4,B2-geo-ref ridge,43,1,D_mask,0.8273682554380136
+circle_D4,B2-geo-ref true,43,1,D_mask,0.8301811036092768
+circle_D4,B2-nom,43,1,D_mask,0.7428498315488827
+circle_D4,B2-nom-ref,43,1,D_mask,0.815331699745296
+circle_D4,MSF-nom,43,1,D_mask,0.7585258352487229
+circle_D4,ZF-ref,43,1,D_mask,0.8064523770671601
+circle_D4,B2-geo ridge,44,1,D_mask,0.771335430250824
+circle_D4,B2-geo-ref ridge,44,1,D_mask,0.8270547290274912
+circle_D4,B2-geo-ref true,44,1,D_mask,0.8300747144908618
+circle_D4,B2-nom,44,1,D_mask,0.7457913991111988
+circle_D4,B2-nom-ref,44,1,D_mask,0.81504585837427
+circle_D4,MSF-nom,44,1,D_mask,0.7570898096329304
+circle_D4,ZF-ref,44,1,D_mask,0.8074319947589662
+circle_D4,B2-geo ridge,42,1,D_inclusion,0.6266344896144371
+circle_D4,B2-geo-ref ridge,42,1,D_inclusion,0.702683692936987
+circle_D4,B2-geo-ref true,42,1,D_inclusion,0.7071850994065764
+circle_D4,B2-nom,42,1,D_inclusion,0.5758538432041979
+circle_D4,B2-nom-ref,42,1,D_inclusion,0.6765019085127796
+circle_D4,MSF-nom,42,1,D_inclusion,0.5955643484888692
+circle_D4,ZF-ref,42,1,D_inclusion,0.6636899556705872
+circle_D4,B2-geo ridge,43,1,D_inclusion,0.624651015564147
+circle_D4,B2-geo-ref ridge,43,1,D_inclusion,0.7034832327964469
+circle_D4,B2-geo-ref true,43,1,D_inclusion,0.7082464837192369
+circle_D4,B2-nom,43,1,D_inclusion,0.5724786393300234
+circle_D4,B2-nom-ref,43,1,D_inclusion,0.6786964272852417
+circle_D4,MSF-nom,43,1,D_inclusion,0.5957217793735384
+circle_D4,ZF-ref,43,1,D_inclusion,0.6645826411518485
+circle_D4,B2-geo ridge,44,1,D_inclusion,0.6249380264295713
+circle_D4,B2-geo-ref ridge,44,1,D_inclusion,0.7035617605878639
+circle_D4,B2-geo-ref true,44,1,D_inclusion,0.7084217411937531
+circle_D4,B2-nom,44,1,D_inclusion,0.5741159894481539
+circle_D4,B2-nom-ref,44,1,D_inclusion,0.6809491216717091
+circle_D4,MSF-nom,44,1,D_inclusion,0.593206867620316
+circle_D4,ZF-ref,44,1,D_inclusion,0.6661579155277664
+circle_D4,B2-geo ridge,42,2,D_mask,0.7189402232638071
+circle_D4,B2-geo-ref ridge,42,2,D_mask,0.7876531654707221
+circle_D4,B2-geo-ref true,42,2,D_mask,0.7895791810849176
+circle_D4,B2-nom,42,2,D_mask,0.6952324110035721
+circle_D4,B2-nom-ref,42,2,D_mask,0.773527858200483
+circle_D4,MSF-nom,42,2,D_mask,0.7060036163686766
+circle_D4,ZF-ref,42,2,D_mask,0.7540570178958063
+circle_D4,B2-geo ridge,43,2,D_mask,0.7203500426169823
+circle_D4,B2-geo-ref ridge,43,2,D_mask,0.7879029896804363
+circle_D4,B2-geo-ref true,43,2,D_mask,0.7906117915772002
+circle_D4,B2-nom,43,2,D_mask,0.6929818600157549
+circle_D4,B2-nom-ref,43,2,D_mask,0.7743521209789626
+circle_D4,MSF-nom,43,2,D_mask,0.7066371936561278
+circle_D4,ZF-ref,43,2,D_mask,0.753114059983897
+circle_D4,B2-geo ridge,44,2,D_mask,0.7217684823218244
+circle_D4,B2-geo-ref ridge,44,2,D_mask,0.7857957044703607
+circle_D4,B2-geo-ref true,44,2,D_mask,0.7885271628006564
+circle_D4,B2-nom,44,2,D_mask,0.6983648880087965
+circle_D4,B2-nom-ref,44,2,D_mask,0.7729804925355278
+circle_D4,MSF-nom,44,2,D_mask,0.704091276747894
+circle_D4,ZF-ref,44,2,D_mask,0.7551379883185125
+circle_D4,B2-geo ridge,42,2,D_inclusion,0.5459852831835512
+circle_D4,B2-geo-ref ridge,42,2,D_inclusion,0.6323770983815166
+circle_D4,B2-geo-ref true,42,2,D_inclusion,0.6360878302501982
+circle_D4,B2-nom,42,2,D_inclusion,0.49440521888192623
+circle_D4,B2-nom-ref,42,2,D_inclusion,0.6062087133264694
+circle_D4,MSF-nom,42,2,D_inclusion,0.5073978288421543
+circle_D4,ZF-ref,42,2,D_inclusion,0.5747821062022319
+circle_D4,B2-geo ridge,43,2,D_inclusion,0.5445340242987984
+circle_D4,B2-geo-ref ridge,43,2,D_inclusion,0.6308008959248396
+circle_D4,B2-geo-ref true,43,2,D_inclusion,0.636331470938217
+circle_D4,B2-nom,43,2,D_inclusion,0.4891874685962923
+circle_D4,B2-nom-ref,43,2,D_inclusion,0.6071475983203624
+circle_D4,MSF-nom,43,2,D_inclusion,0.5072675260335587
+circle_D4,ZF-ref,43,2,D_inclusion,0.5756064881635327
+circle_D4,B2-geo ridge,44,2,D_inclusion,0.5448862907650621
+circle_D4,B2-geo-ref ridge,44,2,D_inclusion,0.6301769629478996
+circle_D4,B2-geo-ref true,44,2,D_inclusion,0.6345898924715259
+circle_D4,B2-nom,44,2,D_inclusion,0.4925599493873229
+circle_D4,B2-nom-ref,44,2,D_inclusion,0.6086731237217686
+circle_D4,MSF-nom,44,2,D_inclusion,0.5042605006120299
+circle_D4,ZF-ref,44,2,D_inclusion,0.578570104642973
+circle_D7,B2-geo ridge,42,0,D_mask,0.7825028131718571
+circle_D7,B2-geo-ref ridge,42,0,D_mask,0.8306296235068827
+circle_D7,B2-geo-ref true,42,0,D_mask,0.8417530390513662
+circle_D7,B2-nom,42,0,D_mask,0.7394723025132509
+circle_D7,B2-nom-ref,42,0,D_mask,0.8060422054230351
+circle_D7,MSF-nom,42,0,D_mask,0.7623283711024685
+circle_D7,ZF-ref,42,0,D_mask,0.8044619637111441
+circle_D7,B2-geo ridge,43,0,D_mask,0.7820028562482103
+circle_D7,B2-geo-ref ridge,43,0,D_mask,0.8333151528125227
+circle_D7,B2-geo-ref true,43,0,D_mask,0.8436054357619632
+circle_D7,B2-nom,43,0,D_mask,0.7385400363384051
+circle_D7,B2-nom-ref,43,0,D_mask,0.8110907043326839
+circle_D7,MSF-nom,43,0,D_mask,0.7633866436011978
+circle_D7,ZF-ref,43,0,D_mask,0.8046829197624209
+circle_D7,B2-geo ridge,44,0,D_mask,0.7822967059535738
+circle_D7,B2-geo-ref ridge,44,0,D_mask,0.830866646349498
+circle_D7,B2-geo-ref true,44,0,D_mask,0.841619494197395
+circle_D7,B2-nom,44,0,D_mask,0.7398183925483778
+circle_D7,B2-nom-ref,44,0,D_mask,0.8068685600807967
+circle_D7,MSF-nom,44,0,D_mask,0.7608712039882682
+circle_D7,ZF-ref,44,0,D_mask,0.8061703699489768
+circle_D7,B2-geo ridge,42,0,D_inclusion,0.6616126840841682
+circle_D7,B2-geo-ref ridge,42,0,D_inclusion,0.7168590029809552
+circle_D7,B2-geo-ref true,42,0,D_inclusion,0.7362105087257763
+circle_D7,B2-nom,42,0,D_inclusion,0.5667319230567402
+circle_D7,B2-nom-ref,42,0,D_inclusion,0.675116553686257
+circle_D7,MSF-nom,42,0,D_inclusion,0.6092659806966948
+circle_D7,ZF-ref,42,0,D_inclusion,0.6675961750517212
+circle_D7,B2-geo ridge,43,0,D_inclusion,0.6600863806629074
+circle_D7,B2-geo-ref ridge,43,0,D_inclusion,0.7190867313006751
+circle_D7,B2-geo-ref true,43,0,D_inclusion,0.7382613153220476
+circle_D7,B2-nom,43,0,D_inclusion,0.5608665668137213
+circle_D7,B2-nom-ref,43,0,D_inclusion,0.6789671468534896
+circle_D7,MSF-nom,43,0,D_inclusion,0.6092983188316773
+circle_D7,ZF-ref,43,0,D_inclusion,0.6678058815791582
+circle_D7,B2-geo ridge,44,0,D_inclusion,0.6605933056039449
+circle_D7,B2-geo-ref ridge,44,0,D_inclusion,0.7178175358100617
+circle_D7,B2-geo-ref true,44,0,D_inclusion,0.7374033600815625
+circle_D7,B2-nom,44,0,D_inclusion,0.5638598667400005
+circle_D7,B2-nom-ref,44,0,D_inclusion,0.677415488137909
+circle_D7,MSF-nom,44,0,D_inclusion,0.6044437810859495
+circle_D7,ZF-ref,44,0,D_inclusion,0.6687509047021813
+circle_D7,B2-geo ridge,42,1,D_mask,0.7452228706257192
+circle_D7,B2-geo-ref ridge,42,1,D_mask,0.7976049294302034
+circle_D7,B2-geo-ref true,42,1,D_mask,0.8075154443898739
+circle_D7,B2-nom,42,1,D_mask,0.6905903793880418
+circle_D7,B2-nom-ref,42,1,D_mask,0.7732882963974264
+circle_D7,MSF-nom,42,1,D_mask,0.7123445596026683
+circle_D7,ZF-ref,42,1,D_mask,0.7647600095732915
+circle_D7,B2-geo ridge,43,1,D_mask,0.7428436623202324
+circle_D7,B2-geo-ref ridge,43,1,D_mask,0.7996000332023763
+circle_D7,B2-geo-ref true,43,1,D_mask,0.8086200008709069
+circle_D7,B2-nom,43,1,D_mask,0.6878517506652392
+circle_D7,B2-nom-ref,43,1,D_mask,0.7758762379398986
+circle_D7,MSF-nom,43,1,D_mask,0.7136195734105324
+circle_D7,ZF-ref,43,1,D_mask,0.7676553277085024
+circle_D7,B2-geo ridge,44,1,D_mask,0.7432617285532492
+circle_D7,B2-geo-ref ridge,44,1,D_mask,0.7977290783800417
+circle_D7,B2-geo-ref true,44,1,D_mask,0.8076223438686302
+circle_D7,B2-nom,44,1,D_mask,0.6904410562568416
+circle_D7,B2-nom-ref,44,1,D_mask,0.774946315582155
+circle_D7,MSF-nom,44,1,D_mask,0.7103673271102797
+circle_D7,ZF-ref,44,1,D_mask,0.7675501554028009
+circle_D7,B2-geo ridge,42,1,D_inclusion,0.594235138657303
+circle_D7,B2-geo-ref ridge,42,1,D_inclusion,0.658462650116129
+circle_D7,B2-geo-ref true,42,1,D_inclusion,0.6747919737392768
+circle_D7,B2-nom,42,1,D_inclusion,0.49215958793671166
+circle_D7,B2-nom-ref,42,1,D_inclusion,0.6118035807071925
+circle_D7,MSF-nom,42,1,D_inclusion,0.5225952492912194
+circle_D7,ZF-ref,42,1,D_inclusion,0.5982272756095807
+circle_D7,B2-geo ridge,43,1,D_inclusion,0.5919098125966654
+circle_D7,B2-geo-ref ridge,43,1,D_inclusion,0.6606467091046594
+circle_D7,B2-geo-ref true,43,1,D_inclusion,0.6772057210315342
+circle_D7,B2-nom,43,1,D_inclusion,0.4859093287357417
+circle_D7,B2-nom-ref,43,1,D_inclusion,0.6136792486513128
+circle_D7,MSF-nom,43,1,D_inclusion,0.5235687511831293
+circle_D7,ZF-ref,43,1,D_inclusion,0.5999420567080047
+circle_D7,B2-geo ridge,44,1,D_inclusion,0.5925345194131816
+circle_D7,B2-geo-ref ridge,44,1,D_inclusion,0.6586781123957606
+circle_D7,B2-geo-ref true,44,1,D_inclusion,0.675952497134881
+circle_D7,B2-nom,44,1,D_inclusion,0.4884566418721049
+circle_D7,B2-nom-ref,44,1,D_inclusion,0.6151315947457858
+circle_D7,MSF-nom,44,1,D_inclusion,0.5189056093804012
+circle_D7,ZF-ref,44,1,D_inclusion,0.6002347091782007
+circle_D7,B2-geo ridge,42,2,D_mask,0.6932554124793369
+circle_D7,B2-geo-ref ridge,42,2,D_mask,0.7567390486304842
+circle_D7,B2-geo-ref true,42,2,D_mask,0.7650497922157892
+circle_D7,B2-nom,42,2,D_mask,0.6381739717881826
+circle_D7,B2-nom-ref,42,2,D_mask,0.7309694167836562
+circle_D7,MSF-nom,42,2,D_mask,0.656541896016942
+circle_D7,ZF-ref,42,2,D_mask,0.7107538808891576
+circle_D7,B2-geo ridge,43,2,D_mask,0.6927509354973842
+circle_D7,B2-geo-ref ridge,43,2,D_mask,0.7557676959772298
+circle_D7,B2-geo-ref true,43,2,D_mask,0.7652481413293886
+circle_D7,B2-nom,43,2,D_mask,0.6357942468497864
+circle_D7,B2-nom-ref,43,2,D_mask,0.7333484041765957
+circle_D7,MSF-nom,43,2,D_mask,0.6579816258704825
+circle_D7,ZF-ref,43,2,D_mask,0.7099560591219894
+circle_D7,B2-geo ridge,44,2,D_mask,0.693486808498744
+circle_D7,B2-geo-ref ridge,44,2,D_mask,0.7547817091466952
+circle_D7,B2-geo-ref true,44,2,D_mask,0.7646572559698483
+circle_D7,B2-nom,44,2,D_mask,0.6422830482149643
+circle_D7,B2-nom-ref,44,2,D_mask,0.7315314726959352
+circle_D7,MSF-nom,44,2,D_mask,0.6549474196728622
+circle_D7,ZF-ref,44,2,D_mask,0.7106129953231338
+circle_D7,B2-geo ridge,42,2,D_inclusion,0.5179747159587056
+circle_D7,B2-geo-ref ridge,42,2,D_inclusion,0.5891900576293236
+circle_D7,B2-geo-ref true,42,2,D_inclusion,0.603081991306766
+circle_D7,B2-nom,42,2,D_inclusion,0.4162261924426488
+circle_D7,B2-nom-ref,42,2,D_inclusion,0.5413229749899359
+circle_D7,MSF-nom,42,2,D_inclusion,0.43298263333684744
+circle_D7,ZF-ref,42,2,D_inclusion,0.5115445793596886
+circle_D7,B2-geo ridge,43,2,D_inclusion,0.5154831515628735
+circle_D7,B2-geo-ref ridge,43,2,D_inclusion,0.5874692128861734
+circle_D7,B2-geo-ref true,43,2,D_inclusion,0.602793091526524
+circle_D7,B2-nom,43,2,D_inclusion,0.4116703629951883
+circle_D7,B2-nom-ref,43,2,D_inclusion,0.5424680132607869
+circle_D7,MSF-nom,43,2,D_inclusion,0.43279350937595995
+circle_D7,ZF-ref,43,2,D_inclusion,0.5131377317259253
+circle_D7,B2-geo ridge,44,2,D_inclusion,0.5150172385066929
+circle_D7,B2-geo-ref ridge,44,2,D_inclusion,0.586967141608512
+circle_D7,B2-geo-ref true,44,2,D_inclusion,0.6033010742166433
+circle_D7,B2-nom,44,2,D_inclusion,0.41425687792161847
+circle_D7,B2-nom-ref,44,2,D_inclusion,0.542301217535121
+circle_D7,MSF-nom,44,2,D_inclusion,0.42864903142380256
+circle_D7,ZF-ref,44,2,D_inclusion,0.5143435967680732
+"circle_D2,4,7",B2-geo ridge,42,0,D_mask,0.8051408741559899
+"circle_D2,4,7",B2-geo-ref ridge,42,0,D_mask,0.8522838707062445
+"circle_D2,4,7",B2-geo-ref true,42,0,D_mask,0.8578430060676199
+"circle_D2,4,7",B2-nom,42,0,D_mask,0.7798125431779913
+"circle_D2,4,7",B2-nom-ref,42,0,D_mask,0.8383095032647048
+"circle_D2,4,7",MSF-nom,42,0,D_mask,0.7939717491511965
+"circle_D2,4,7",ZF-ref,42,0,D_mask,0.8335237005961479
+"circle_D2,4,7",B2-geo ridge,43,0,D_mask,0.8052008662455818
+"circle_D2,4,7",B2-geo-ref ridge,43,0,D_mask,0.8544886239962682
+"circle_D2,4,7",B2-geo-ref true,43,0,D_mask,0.8595994517185895
+"circle_D2,4,7",B2-nom,43,0,D_mask,0.7793301957052088
+"circle_D2,4,7",B2-nom-ref,43,0,D_mask,0.8409299423830713
+"circle_D2,4,7",MSF-nom,43,0,D_mask,0.7950852559636178
+"circle_D2,4,7",ZF-ref,43,0,D_mask,0.8340242470456105
+"circle_D2,4,7",B2-geo ridge,44,0,D_mask,0.8055777472881459
+"circle_D2,4,7",B2-geo-ref ridge,44,0,D_mask,0.8528010197579693
+"circle_D2,4,7",B2-geo-ref true,44,0,D_mask,0.8582680187011439
+"circle_D2,4,7",B2-nom,44,0,D_mask,0.7800420983744193
+"circle_D2,4,7",B2-nom-ref,44,0,D_mask,0.837988547689359
+"circle_D2,4,7",MSF-nom,44,0,D_mask,0.7925758442417677
+"circle_D2,4,7",ZF-ref,44,0,D_mask,0.8353491127688498
+"circle_D2,4,7",B2-geo ridge,42,0,D_inclusion,0.6907703969225087
+"circle_D2,4,7",B2-geo-ref ridge,42,0,D_inclusion,0.752892136747838
+"circle_D2,4,7",B2-geo-ref true,42,0,D_inclusion,0.7623856051703587
+"circle_D2,4,7",B2-nom,42,0,D_inclusion,0.6386672640575219
+"circle_D2,4,7",B2-nom-ref,42,0,D_inclusion,0.7274853857456638
+"circle_D2,4,7",MSF-nom,42,0,D_inclusion,0.6626816212152242
+"circle_D2,4,7",ZF-ref,42,0,D_inclusion,0.7169734230672182
+"circle_D2,4,7",B2-geo ridge,43,0,D_inclusion,0.6891737885626602
+"circle_D2,4,7",B2-geo-ref ridge,43,0,D_inclusion,0.7547896324961951
+"circle_D2,4,7",B2-geo-ref true,43,0,D_inclusion,0.7640239706216146
+"circle_D2,4,7",B2-nom,43,0,D_inclusion,0.6341417405436431
+"circle_D2,4,7",B2-nom-ref,43,0,D_inclusion,0.7303445225563749
+"circle_D2,4,7",MSF-nom,43,0,D_inclusion,0.6629589330984172
+"circle_D2,4,7",ZF-ref,43,0,D_inclusion,0.7181873963118555
+"circle_D2,4,7",B2-geo ridge,44,0,D_inclusion,0.6894586259228425
+"circle_D2,4,7",B2-geo-ref ridge,44,0,D_inclusion,0.753845612078616
+"circle_D2,4,7",B2-geo-ref true,44,0,D_inclusion,0.7633480227436492
+"circle_D2,4,7",B2-nom,44,0,D_inclusion,0.6361177133907888
+"circle_D2,4,7",B2-nom-ref,44,0,D_inclusion,0.7300601655660861
+"circle_D2,4,7",MSF-nom,44,0,D_inclusion,0.6589733139534145
+"circle_D2,4,7",ZF-ref,44,0,D_inclusion,0.7189732182345506
+"circle_D2,4,7",B2-geo ridge,42,1,D_mask,0.7649833406355521
+"circle_D2,4,7",B2-geo-ref ridge,42,1,D_mask,0.8200729005828015
+"circle_D2,4,7",B2-geo-ref true,42,1,D_mask,0.824587863758645
+"circle_D2,4,7",B2-nom,42,1,D_mask,0.7340101923179132
+"circle_D2,4,7",B2-nom-ref,42,1,D_mask,0.8056889712316697
+"circle_D2,4,7",MSF-nom,42,1,D_mask,0.748788721011715
+"circle_D2,4,7",ZF-ref,42,1,D_mask,0.7968700018777888
+"circle_D2,4,7",B2-geo ridge,43,1,D_mask,0.7637789142113752
+"circle_D2,4,7",B2-geo-ref ridge,43,1,D_mask,0.8217761597842225
+"circle_D2,4,7",B2-geo-ref true,43,1,D_mask,0.8258689714760574
+"circle_D2,4,7",B2-nom,43,1,D_mask,0.7320617833161447
+"circle_D2,4,7",B2-nom-ref,43,1,D_mask,0.8074168960523355
+"circle_D2,4,7",MSF-nom,43,1,D_mask,0.749851492556654
+"circle_D2,4,7",ZF-ref,43,1,D_mask,0.7983792834266751
+"circle_D2,4,7",B2-geo ridge,44,1,D_mask,0.764626398955236
+"circle_D2,4,7",B2-geo-ref ridge,44,1,D_mask,0.8206920194695795
+"circle_D2,4,7",B2-geo-ref true,44,1,D_mask,0.8252462124462882
+"circle_D2,4,7",B2-nom,44,1,D_mask,0.7346867856894437
+"circle_D2,4,7",B2-nom-ref,44,1,D_mask,0.8070523144260927
+"circle_D2,4,7",MSF-nom,44,1,D_mask,0.7477473281636946
+"circle_D2,4,7",ZF-ref,44,1,D_mask,0.7990319680000066
+"circle_D2,4,7",B2-geo ridge,42,1,D_inclusion,0.6194173180117238
+"circle_D2,4,7",B2-geo-ref ridge,42,1,D_inclusion,0.6927215324537236
+"circle_D2,4,7",B2-geo-ref true,42,1,D_inclusion,0.6999861215630987
+"circle_D2,4,7",B2-nom,42,1,D_inclusion,0.5604862320558771
+"circle_D2,4,7",B2-nom-ref,42,1,D_inclusion,0.6639303174931313
+"circle_D2,4,7",MSF-nom,42,1,D_inclusion,0.5820385010992892
+"circle_D2,4,7",ZF-ref,42,1,D_inclusion,0.6492344645097771
+"circle_D2,4,7",B2-geo ridge,43,1,D_inclusion,0.6172316874260705
+"circle_D2,4,7",B2-geo-ref ridge,43,1,D_inclusion,0.6942479440107574
+"circle_D2,4,7",B2-geo-ref true,43,1,D_inclusion,0.70159375021966
+"circle_D2,4,7",B2-nom,43,1,D_inclusion,0.5558395190730876
+"circle_D2,4,7",B2-nom-ref,43,1,D_inclusion,0.6655505082114774
+"circle_D2,4,7",MSF-nom,43,1,D_inclusion,0.5828293805845004
+"circle_D2,4,7",ZF-ref,43,1,D_inclusion,0.6507451040591
+"circle_D2,4,7",B2-geo ridge,44,1,D_inclusion,0.6180184499516396
+"circle_D2,4,7",B2-geo-ref ridge,44,1,D_inclusion,0.6934031351670695
+"circle_D2,4,7",B2-geo-ref true,44,1,D_inclusion,0.701054725548271
+"circle_D2,4,7",B2-nom,44,1,D_inclusion,0.5580155194073271
+"circle_D2,4,7",B2-nom-ref,44,1,D_inclusion,0.6677656537833595
+"circle_D2,4,7",MSF-nom,44,1,D_inclusion,0.5793947900460369
+"circle_D2,4,7",ZF-ref,44,1,D_inclusion,0.6518152468799429
+"circle_D2,4,7",B2-geo ridge,42,2,D_mask,0.7129376716809686
+"circle_D2,4,7",B2-geo-ref ridge,42,2,D_mask,0.7807282835508965
+"circle_D2,4,7",B2-geo-ref true,42,2,D_mask,0.7842419934743655
+"circle_D2,4,7",B2-nom,42,2,D_mask,0.6831503273435205
+"circle_D2,4,7",B2-nom-ref,42,2,D_mask,0.7651526961195596
+"circle_D2,4,7",MSF-nom,42,2,D_mask,0.6963558458257292
+"circle_D2,4,7",ZF-ref,42,2,D_mask,0.7447603762840498
+"circle_D2,4,7",B2-geo ridge,43,2,D_mask,0.7135900511099412
+"circle_D2,4,7",B2-geo-ref ridge,43,2,D_mask,0.7806387599715844
+"circle_D2,4,7",B2-geo-ref true,43,2,D_mask,0.7849648121445448
+"circle_D2,4,7",B2-nom,43,2,D_mask,0.6811999238069189
+"circle_D2,4,7",B2-nom-ref,43,2,D_mask,0.7662520990304765
+"circle_D2,4,7",MSF-nom,43,2,D_mask,0.6972814035040094
+"circle_D2,4,7",ZF-ref,43,2,D_mask,0.7440243343652775
+"circle_D2,4,7",B2-geo ridge,44,2,D_mask,0.7148828307490868
+"circle_D2,4,7",B2-geo-ref ridge,44,2,D_mask,0.7790120371665002
+"circle_D2,4,7",B2-geo-ref true,44,2,D_mask,0.7834490331390196
+"circle_D2,4,7",B2-nom,44,2,D_mask,0.6865288130738461
+"circle_D2,4,7",B2-nom-ref,44,2,D_mask,0.7647571754644951
+"circle_D2,4,7",MSF-nom,44,2,D_mask,0.6947885834028853
+"circle_D2,4,7",ZF-ref,44,2,D_mask,0.7459040301056424
+"circle_D2,4,7",B2-geo ridge,42,2,D_inclusion,0.5397636759763009
+"circle_D2,4,7",B2-geo-ref ridge,42,2,D_inclusion,0.6223506843258324
+"circle_D2,4,7",B2-geo-ref true,42,2,D_inclusion,0.6287349131901769
+"circle_D2,4,7",B2-nom,42,2,D_inclusion,0.4801827999559054
+"circle_D2,4,7",B2-nom-ref,42,2,D_inclusion,0.5933832731663785
+"circle_D2,4,7",MSF-nom,42,2,D_inclusion,0.49410002112915313
+"circle_D2,4,7",ZF-ref,42,2,D_inclusion,0.5609302977577872
+"circle_D2,4,7",B2-geo ridge,43,2,D_inclusion,0.5378218611193331
+"circle_D2,4,7",B2-geo-ref ridge,43,2,D_inclusion,0.6211793918116946
+"circle_D2,4,7",B2-geo-ref true,43,2,D_inclusion,0.6288245719879635
+"circle_D2,4,7",B2-nom,43,2,D_inclusion,0.47496777593217965
+"circle_D2,4,7",B2-nom-ref,43,2,D_inclusion,0.5942038053227621
+"circle_D2,4,7",MSF-nom,43,2,D_inclusion,0.4943679009784779
+"circle_D2,4,7",ZF-ref,43,2,D_inclusion,0.56220492881808
+"circle_D2,4,7",B2-geo ridge,44,2,D_inclusion,0.5381887360724845
+"circle_D2,4,7",B2-geo-ref ridge,44,2,D_inclusion,0.6204995671380117
+"circle_D2,4,7",B2-geo-ref true,44,2,D_inclusion,0.6279274795673135
+"circle_D2,4,7",B2-nom,44,2,D_inclusion,0.47808694304676436
+"circle_D2,4,7",B2-nom-ref,44,2,D_inclusion,0.5945812711866242
+"circle_D2,4,7",MSF-nom,44,2,D_inclusion,0.49073967723679746
+"circle_D2,4,7",ZF-ref,44,2,D_inclusion,0.5645129979985309
+limb_D0,B2-geo ridge,42,0,D_mask,0.7480796375644357
+limb_D0,B2-geo-ref ridge,42,0,D_mask,0.7720848111025413
+limb_D0,B2-geo-ref true,42,0,D_mask,0.7665131735584151
+limb_D0,B2-nom,42,0,D_mask,0.7508942956639703
+limb_D0,B2-nom-ref,42,0,D_mask,0.7770334337703334
+limb_D0,MSF-nom,42,0,D_mask,0.7447517844323583
+limb_D0,ZF-ref,42,0,D_mask,0.7751022102130355
+limb_D0,B2-geo ridge,43,0,D_mask,0.7468838693829669
+limb_D0,B2-geo-ref ridge,43,0,D_mask,0.7746574898069425
+limb_D0,B2-geo-ref true,43,0,D_mask,0.7686124309302416
+limb_D0,B2-nom,43,0,D_mask,0.7523877238253804
+limb_D0,B2-nom-ref,43,0,D_mask,0.7791532564562961
+limb_D0,MSF-nom,43,0,D_mask,0.7432458035165602
+limb_D0,ZF-ref,43,0,D_mask,0.7776059210716731
+limb_D0,B2-geo ridge,44,0,D_mask,0.7461308894764249
+limb_D0,B2-geo-ref ridge,44,0,D_mask,0.7708347232405957
+limb_D0,B2-geo-ref true,44,0,D_mask,0.7643291030229706
+limb_D0,B2-nom,44,0,D_mask,0.7487810489893356
+limb_D0,B2-nom-ref,44,0,D_mask,0.7757837955473481
+limb_D0,MSF-nom,44,0,D_mask,0.7435694814758099
+limb_D0,ZF-ref,44,0,D_mask,0.772290517025031
+limb_D0,B2-geo ridge,42,0,D_inclusion,0.6017056446720173
+limb_D0,B2-geo-ref ridge,42,0,D_inclusion,0.6319885926971814
+limb_D0,B2-geo-ref true,42,0,D_inclusion,0.6132704355474904
+limb_D0,B2-nom,42,0,D_inclusion,0.6095326320964018
+limb_D0,B2-nom-ref,42,0,D_inclusion,0.630796531295611
+limb_D0,MSF-nom,42,0,D_inclusion,0.6120047305995643
+limb_D0,ZF-ref,42,0,D_inclusion,0.6256105763258505
+limb_D0,B2-geo ridge,43,0,D_inclusion,0.5984164932537825
+limb_D0,B2-geo-ref ridge,43,0,D_inclusion,0.6294278906765899
+limb_D0,B2-geo-ref true,43,0,D_inclusion,0.61035054723537
+limb_D0,B2-nom,43,0,D_inclusion,0.6093345115514548
+limb_D0,B2-nom-ref,43,0,D_inclusion,0.6300095837136067
+limb_D0,MSF-nom,43,0,D_inclusion,0.6114693604040069
+limb_D0,ZF-ref,43,0,D_inclusion,0.6208183726725489
+limb_D0,B2-geo ridge,44,0,D_inclusion,0.5980288560398801
+limb_D0,B2-geo-ref ridge,44,0,D_inclusion,0.6302436651118448
+limb_D0,B2-geo-ref true,44,0,D_inclusion,0.6122142610680341
+limb_D0,B2-nom,44,0,D_inclusion,0.6083140967316018
+limb_D0,B2-nom-ref,44,0,D_inclusion,0.6319685378242376
+limb_D0,MSF-nom,44,0,D_inclusion,0.6101124691486339
+limb_D0,ZF-ref,44,0,D_inclusion,0.6256021215541974
+limb_D0,B2-geo ridge,42,1,D_mask,0.7222968542023077
+limb_D0,B2-geo-ref ridge,42,1,D_mask,0.7510703979846971
+limb_D0,B2-geo-ref true,42,1,D_mask,0.7411947453437681
+limb_D0,B2-nom,42,1,D_mask,0.6629515932973012
+limb_D0,B2-nom-ref,42,1,D_mask,0.7543114981396998
+limb_D0,MSF-nom,42,1,D_mask,0.7035450084664366
+limb_D0,ZF-ref,42,1,D_mask,0.747579210310201
+limb_D0,B2-geo ridge,43,1,D_mask,0.7206046890961431
+limb_D0,B2-geo-ref ridge,43,1,D_mask,0.7513073017884527
+limb_D0,B2-geo-ref true,43,1,D_mask,0.741174706003198
+limb_D0,B2-nom,43,1,D_mask,0.6637499649765266
+limb_D0,B2-nom-ref,43,1,D_mask,0.7524328327924509
+limb_D0,MSF-nom,43,1,D_mask,0.7040012079258606
+limb_D0,ZF-ref,43,1,D_mask,0.749574370522149
+limb_D0,B2-geo ridge,44,1,D_mask,0.7199994027310652
+limb_D0,B2-geo-ref ridge,44,1,D_mask,0.7516024972060456
+limb_D0,B2-geo-ref true,44,1,D_mask,0.7419703559785739
+limb_D0,B2-nom,44,1,D_mask,0.6638778472054166
+limb_D0,B2-nom-ref,44,1,D_mask,0.7511160978547762
+limb_D0,MSF-nom,44,1,D_mask,0.7029747610936959
+limb_D0,ZF-ref,44,1,D_mask,0.7448254361574866
+limb_D0,B2-geo ridge,42,1,D_inclusion,0.5552492141966485
+limb_D0,B2-geo-ref ridge,42,1,D_inclusion,0.5943996141248273
+limb_D0,B2-geo-ref true,42,1,D_inclusion,0.5724847884405004
+limb_D0,B2-nom,42,1,D_inclusion,0.5031974443592927
+limb_D0,B2-nom-ref,42,1,D_inclusion,0.5902117006945226
+limb_D0,MSF-nom,42,1,D_inclusion,0.5496512574136962
+limb_D0,ZF-ref,42,1,D_inclusion,0.5892117276763236
+limb_D0,B2-geo ridge,43,1,D_inclusion,0.5522008384127755
+limb_D0,B2-geo-ref ridge,43,1,D_inclusion,0.5920956193622
+limb_D0,B2-geo-ref true,43,1,D_inclusion,0.571910612439776
+limb_D0,B2-nom,43,1,D_inclusion,0.502833698690175
+limb_D0,B2-nom-ref,43,1,D_inclusion,0.5862457117122093
+limb_D0,MSF-nom,43,1,D_inclusion,0.5502348189284524
+limb_D0,ZF-ref,43,1,D_inclusion,0.5863866527638396
+limb_D0,B2-geo ridge,44,1,D_inclusion,0.5518215314285765
+limb_D0,B2-geo-ref ridge,44,1,D_inclusion,0.5934872117506336
+limb_D0,B2-geo-ref true,44,1,D_inclusion,0.5727499911348347
+limb_D0,B2-nom,44,1,D_inclusion,0.5035269730395168
+limb_D0,B2-nom-ref,44,1,D_inclusion,0.5876966956636648
+limb_D0,MSF-nom,44,1,D_inclusion,0.548754290164647
+limb_D0,ZF-ref,44,1,D_inclusion,0.5830775882606118
+limb_D0,B2-geo ridge,42,2,D_mask,0.6838370469221864
+limb_D0,B2-geo-ref ridge,42,2,D_mask,0.71928181007257
+limb_D0,B2-geo-ref true,42,2,D_mask,0.7073133095854461
+limb_D0,B2-nom,42,2,D_mask,0.6174896314825827
+limb_D0,B2-nom-ref,42,2,D_mask,0.7131835212221092
+limb_D0,MSF-nom,42,2,D_mask,0.661397758488747
+limb_D0,ZF-ref,42,2,D_mask,0.6996126543948593
+limb_D0,B2-geo ridge,43,2,D_mask,0.685652121971908
+limb_D0,B2-geo-ref ridge,43,2,D_mask,0.7175087472830154
+limb_D0,B2-geo-ref true,43,2,D_mask,0.7079147310263953
+limb_D0,B2-nom,43,2,D_mask,0.6189895739717389
+limb_D0,B2-nom-ref,43,2,D_mask,0.7112179064325903
+limb_D0,MSF-nom,43,2,D_mask,0.662285896638386
+limb_D0,ZF-ref,43,2,D_mask,0.7001819108781656
+limb_D0,B2-geo ridge,44,2,D_mask,0.6857535682993893
+limb_D0,B2-geo-ref ridge,44,2,D_mask,0.7177935943132947
+limb_D0,B2-geo-ref true,44,2,D_mask,0.7073117429700482
+limb_D0,B2-nom,44,2,D_mask,0.6186120854155518
+limb_D0,B2-nom-ref,44,2,D_mask,0.7105600031206554
+limb_D0,MSF-nom,44,2,D_mask,0.6601272260542597
+limb_D0,ZF-ref,44,2,D_mask,0.7013766049348757
+limb_D0,B2-geo ridge,42,2,D_inclusion,0.5016402712530772
+limb_D0,B2-geo-ref ridge,42,2,D_inclusion,0.5481440041187126
+limb_D0,B2-geo-ref true,42,2,D_inclusion,0.5210147919807838
+limb_D0,B2-nom,42,2,D_inclusion,0.43766220189335253
+limb_D0,B2-nom-ref,42,2,D_inclusion,0.5292175247213544
+limb_D0,MSF-nom,42,2,D_inclusion,0.4797062964634551
+limb_D0,ZF-ref,42,2,D_inclusion,0.5244583958957673
+limb_D0,B2-geo ridge,43,2,D_inclusion,0.49984512064877146
+limb_D0,B2-geo-ref ridge,43,2,D_inclusion,0.5442662265314538
+limb_D0,B2-geo-ref true,43,2,D_inclusion,0.5206248895329224
+limb_D0,B2-nom,43,2,D_inclusion,0.4365689705662346
+limb_D0,B2-nom-ref,43,2,D_inclusion,0.5273216290022298
+limb_D0,MSF-nom,43,2,D_inclusion,0.4809554722582324
+limb_D0,ZF-ref,43,2,D_inclusion,0.5235170561864028
+limb_D0,B2-geo ridge,44,2,D_inclusion,0.5002330091889629
+limb_D0,B2-geo-ref ridge,44,2,D_inclusion,0.5457881398167506
+limb_D0,B2-geo-ref true,44,2,D_inclusion,0.5225032182040815
+limb_D0,B2-nom,44,2,D_inclusion,0.4364710798062586
+limb_D0,B2-nom-ref,44,2,D_inclusion,0.529063596493569
+limb_D0,MSF-nom,44,2,D_inclusion,0.4769881548827288
+limb_D0,ZF-ref,44,2,D_inclusion,0.52558040787146
+limb_D4,B2-geo ridge,42,0,D_mask,0.738979673956894
+limb_D4,B2-geo-ref ridge,42,0,D_mask,0.7651270332539284
+limb_D4,B2-geo-ref true,42,0,D_mask,0.7626139870451409
+limb_D4,B2-nom,42,0,D_mask,0.7285916430935362
+limb_D4,B2-nom-ref,42,0,D_mask,0.7676261882315002
+limb_D4,MSF-nom,42,0,D_mask,0.7357569352704295
+limb_D4,ZF-ref,42,0,D_mask,0.7598722740061619
+limb_D4,B2-geo ridge,43,0,D_mask,0.7360286270830837
+limb_D4,B2-geo-ref ridge,43,0,D_mask,0.7651688681148208
+limb_D4,B2-geo-ref true,43,0,D_mask,0.762637079213629
+limb_D4,B2-nom,43,0,D_mask,0.7303931766486398
+limb_D4,B2-nom-ref,43,0,D_mask,0.7717528596334293
+limb_D4,MSF-nom,43,0,D_mask,0.7373176799058401
+limb_D4,ZF-ref,43,0,D_mask,0.7613609769867014
+limb_D4,B2-geo ridge,44,0,D_mask,0.7352154992553779
+limb_D4,B2-geo-ref ridge,44,0,D_mask,0.7640367334398563
+limb_D4,B2-geo-ref true,44,0,D_mask,0.760040495867035
+limb_D4,B2-nom,44,0,D_mask,0.7293160180355821
+limb_D4,B2-nom-ref,44,0,D_mask,0.7639158615643977
+limb_D4,MSF-nom,44,0,D_mask,0.7340192429846121
+limb_D4,ZF-ref,44,0,D_mask,0.7552326596651553
+limb_D4,B2-geo ridge,42,0,D_inclusion,0.587510440559824
+limb_D4,B2-geo-ref ridge,42,0,D_inclusion,0.6175540545158454
+limb_D4,B2-geo-ref true,42,0,D_inclusion,0.606227856232744
+limb_D4,B2-nom,42,0,D_inclusion,0.5767312782525231
+limb_D4,B2-nom-ref,42,0,D_inclusion,0.6147946348934521
+limb_D4,MSF-nom,42,0,D_inclusion,0.595602669459488
+limb_D4,ZF-ref,42,0,D_inclusion,0.6040864794373024
+limb_D4,B2-geo ridge,43,0,D_inclusion,0.5840955587711781
+limb_D4,B2-geo-ref ridge,43,0,D_inclusion,0.6149530579733853
+limb_D4,B2-geo-ref true,43,0,D_inclusion,0.6022028825541789
+limb_D4,B2-nom,43,0,D_inclusion,0.5733555302093534
+limb_D4,B2-nom-ref,43,0,D_inclusion,0.6153439150290767
+limb_D4,MSF-nom,43,0,D_inclusion,0.5956060441618672
+limb_D4,ZF-ref,43,0,D_inclusion,0.5980236046225065
+limb_D4,B2-geo ridge,44,0,D_inclusion,0.5834282274871999
+limb_D4,B2-geo-ref ridge,44,0,D_inclusion,0.6136816967848544
+limb_D4,B2-geo-ref true,44,0,D_inclusion,0.6024432086352004
+limb_D4,B2-nom,44,0,D_inclusion,0.5752128709848809
+limb_D4,B2-nom-ref,44,0,D_inclusion,0.6090644447850398
+limb_D4,MSF-nom,44,0,D_inclusion,0.592468036909965
+limb_D4,ZF-ref,44,0,D_inclusion,0.6001873529724258
+limb_D4,B2-geo ridge,42,1,D_mask,0.7116365693142527
+limb_D4,B2-geo-ref ridge,42,1,D_mask,0.7421979620718486
+limb_D4,B2-geo-ref true,42,1,D_mask,0.7346427698214868
+limb_D4,B2-nom,42,1,D_mask,0.6512634274729203
+limb_D4,B2-nom-ref,42,1,D_mask,0.7398626345850069
+limb_D4,MSF-nom,42,1,D_mask,0.6931793628653717
+limb_D4,ZF-ref,42,1,D_mask,0.7333949144085842
+limb_D4,B2-geo ridge,43,1,D_mask,0.7100319966724078
+limb_D4,B2-geo-ref ridge,43,1,D_mask,0.7410654242118769
+limb_D4,B2-geo-ref true,43,1,D_mask,0.7346230581345793
+limb_D4,B2-nom,43,1,D_mask,0.6497948190720981
+limb_D4,B2-nom-ref,43,1,D_mask,0.737146752436483
+limb_D4,MSF-nom,43,1,D_mask,0.6936626819998314
+limb_D4,ZF-ref,43,1,D_mask,0.7349636646007964
+limb_D4,B2-geo ridge,44,1,D_mask,0.7092823242958229
+limb_D4,B2-geo-ref ridge,44,1,D_mask,0.7394339328444689
+limb_D4,B2-geo-ref true,44,1,D_mask,0.7341042031090503
+limb_D4,B2-nom,44,1,D_mask,0.6507790417130631
+limb_D4,B2-nom-ref,44,1,D_mask,0.7370327333848329
+limb_D4,MSF-nom,44,1,D_mask,0.6925191688701421
+limb_D4,ZF-ref,44,1,D_mask,0.7321538318946428
+limb_D4,B2-geo ridge,42,1,D_inclusion,0.5418611991279818
+limb_D4,B2-geo-ref ridge,42,1,D_inclusion,0.5786569521330978
+limb_D4,B2-geo-ref true,42,1,D_inclusion,0.5630632896115494
+limb_D4,B2-nom,42,1,D_inclusion,0.48031268705074576
+limb_D4,B2-nom-ref,42,1,D_inclusion,0.5655826219390376
+limb_D4,MSF-nom,42,1,D_inclusion,0.5265128927183936
+limb_D4,ZF-ref,42,1,D_inclusion,0.565263053323088
+limb_D4,B2-geo ridge,43,1,D_inclusion,0.5388197625178441
+limb_D4,B2-geo-ref ridge,43,1,D_inclusion,0.5769233568713511
+limb_D4,B2-geo-ref true,43,1,D_inclusion,0.5604471100218245
+limb_D4,B2-nom,43,1,D_inclusion,0.47767403044376133
+limb_D4,B2-nom-ref,43,1,D_inclusion,0.5640438498086474
+limb_D4,MSF-nom,43,1,D_inclusion,0.5262637612616909
+limb_D4,ZF-ref,43,1,D_inclusion,0.5633586771644992
+limb_D4,B2-geo ridge,44,1,D_inclusion,0.538440595531311
+limb_D4,B2-geo-ref ridge,44,1,D_inclusion,0.5774204593165231
+limb_D4,B2-geo-ref true,44,1,D_inclusion,0.5622678711844967
+limb_D4,B2-nom,44,1,D_inclusion,0.47918751253872005
+limb_D4,B2-nom-ref,44,1,D_inclusion,0.5646256620979372
+limb_D4,MSF-nom,44,1,D_inclusion,0.5245203082149317
+limb_D4,ZF-ref,44,1,D_inclusion,0.5620136595540822
+limb_D4,B2-geo ridge,42,2,D_mask,0.6746100288712111
+limb_D4,B2-geo-ref ridge,42,2,D_mask,0.7076898898692615
+limb_D4,B2-geo-ref true,42,2,D_mask,0.7009473201163273
+limb_D4,B2-nom,42,2,D_mask,0.6021124706811672
+limb_D4,B2-nom-ref,42,2,D_mask,0.7004237249186368
+limb_D4,MSF-nom,42,2,D_mask,0.6456160473017813
+limb_D4,ZF-ref,42,2,D_mask,0.6811980141554727
+limb_D4,B2-geo ridge,43,2,D_mask,0.6767332292558786
+limb_D4,B2-geo-ref ridge,43,2,D_mask,0.708379468950026
+limb_D4,B2-geo-ref true,43,2,D_mask,0.7013323911586169
+limb_D4,B2-nom,43,2,D_mask,0.6029668114733081
+limb_D4,B2-nom-ref,43,2,D_mask,0.6951168315608693
+limb_D4,MSF-nom,43,2,D_mask,0.6457890091955598
+limb_D4,ZF-ref,43,2,D_mask,0.6826389491977977
+limb_D4,B2-geo ridge,44,2,D_mask,0.6762930010461056
+limb_D4,B2-geo-ref ridge,44,2,D_mask,0.7089980102686161
+limb_D4,B2-geo-ref true,44,2,D_mask,0.7023816109200104
+limb_D4,B2-nom,44,2,D_mask,0.6046215815820567
+limb_D4,B2-nom-ref,44,2,D_mask,0.699063902362452
+limb_D4,MSF-nom,44,2,D_mask,0.6444684387091109
+limb_D4,ZF-ref,44,2,D_mask,0.6840537140078204
+limb_D4,B2-geo ridge,42,2,D_inclusion,0.4906335124204003
+limb_D4,B2-geo-ref ridge,42,2,D_inclusion,0.5303432225928311
+limb_D4,B2-geo-ref true,42,2,D_inclusion,0.5143627462949426
+limb_D4,B2-nom,42,2,D_inclusion,0.4126813521721387
+limb_D4,B2-nom-ref,42,2,D_inclusion,0.5099178201211494
+limb_D4,MSF-nom,42,2,D_inclusion,0.4483511538270905
+limb_D4,ZF-ref,42,2,D_inclusion,0.5009852572190807
+limb_D4,B2-geo ridge,43,2,D_inclusion,0.48917528652674047
+limb_D4,B2-geo-ref ridge,43,2,D_inclusion,0.530272702150876
+limb_D4,B2-geo-ref true,43,2,D_inclusion,0.5114247271771427
+limb_D4,B2-nom,43,2,D_inclusion,0.41087973671429745
+limb_D4,B2-nom-ref,43,2,D_inclusion,0.5037912095017422
+limb_D4,MSF-nom,43,2,D_inclusion,0.4481785266328464
+limb_D4,ZF-ref,43,2,D_inclusion,0.5007962945140196
+limb_D4,B2-geo ridge,44,2,D_inclusion,0.4897356897415407
+limb_D4,B2-geo-ref ridge,44,2,D_inclusion,0.5321669396869579
+limb_D4,B2-geo-ref true,44,2,D_inclusion,0.5145585312903339
+limb_D4,B2-nom,44,2,D_inclusion,0.41349518004112257
+limb_D4,B2-nom-ref,44,2,D_inclusion,0.5101232454942176
+limb_D4,MSF-nom,44,2,D_inclusion,0.44436449195290767
+limb_D4,ZF-ref,44,2,D_inclusion,0.502183523051335

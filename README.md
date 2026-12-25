@@ -127,6 +127,11 @@ pinned inside the code and in the evaluation registry. Consequences:
 `examples/quickstart.py` shows how to use the model and the fault-mask path
 directly without these checks.
 
+One line was removed later: an outdated remark on the frequency range in the
+text report of `msf/metrics.py` (December 2026). No calculation changed. The
+hash of the earlier file is still recorded in the evaluation registry
+(`E1_config.json`) and in `results/P1_MSF_G/G2b/runner.py`.
+
 ## Data availability
 
 | Data | Availability |
