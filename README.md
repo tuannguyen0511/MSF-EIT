@@ -147,7 +147,8 @@ hash of the earlier file is still recorded in the evaluation registry
 ## Citation
 
 The releases are archived on Zenodo: https://doi.org/10.5281/zenodo.25628959 (all
-versions). Version 1.1.0 adds `displacement/part_J_fat/`.
+versions). Version 1.1.0 added `displacement/part_J_fat/`. Version 1.2.0 adds
+`displacement/part_K_phantom/` and `displacement/part_L_layershape/`.
 See `CITATION.cff`. Please also cite the KIT4 and Deng datasets if you use them.
 
 ## License

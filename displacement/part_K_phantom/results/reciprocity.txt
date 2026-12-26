@@ -1,0 +1,5 @@
+phantom 3 reciprocity error 0.430, SD of a log reading 0.411
+phantom 5 reciprocity error 0.423, SD of a log reading 0.449
+phantom 7 reciprocity error 0.203, SD of a log reading 0.133
+phantom 9 reciprocity error 0.231, SD of a log reading 0.147
+tank 36 frames, reciprocity error 0.0083 to 0.0110, SD of a log reading 0.0150 to 0.0252

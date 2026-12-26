@@ -18,6 +18,8 @@ because the scripts find each other by relative path.
 | `part_H_checks/` | Assumption test (rotation, ellipses, fat layers, noise), joint estimate of angles and conductivity, network ZF-ref | sections 3.1, 3.2 and 3.4, tables S3 and S11 |
 | `part_I_refnets/` | Networks that also read the reference voltages (B2-nom-ref, B2-geo-ref), reference-voltage test, their images of the tank | sections 3.4 and 3.5, figure 5, tables S12, S13 and S15 |
 | `part_J_fat/` | Ridge estimator fitted with an outer layer of low conductivity, layer test | sections 2.5 and 3.2, table S4 |
+| `part_K_phantom/` | Angle estimators applied to the lymphedema limb phantom, consistency checks, reciprocity errors | sections 2.9 and 3.6, table S19 |
+| `part_L_layershape/` | Layers thickest on one, two or three sides, with the estimators of part J; hidden and visible part of the tank errors | sections 2.5, 3.2 and 3.3, tables 3 and S20 |
 | `paper_figures/` | `figures.py`: figures 1 to 5 and S3 | |
 
 The estimators are in `part_E_selfcal/code/base.py`: `Est.ridge`, `Est.model`
@@ -28,7 +30,7 @@ Jacobian for any electrode angles is `Ops.Jac` in `part_D_geometry/code/ops.py`.
 
 The `requirements.txt` of the repository. The results were computed with Python
 3.11.9, NumPy 2.4.6, SciPy 1.17.1 and PyTorch 2.11.0 (CUDA 12.8) on Windows 11
-with an NVIDIA GeForce RTX 5090. Parts C to J need a CUDA GPU, except
+with an NVIDIA GeForce RTX 5090. Parts C to L need a CUDA GPU, except
 `gen.py`, `evalc_cpu.py`, `agg_cpu.py` and the scripts listed next. `Ops` in
 part D and `evalc.py` read `ref/j2c2_info.mat` of this repository from GitHub;
 the test scripts of part I read the local copy.
@@ -82,7 +84,18 @@ The steps below need the weights of MSF-FA and B2-FA (seeds 42 to 44) in
    `python agg_j.py`, `python tank_j.py`. The first run used the scene, fault
    and noise seeds of the part I test by mistake. The test was repeated with
    unused seeds and nothing else changed; `results/` is the repeated test, used
-   in the paper, and `results_seed20261701/` the first run.
+   in the paper, and `results_seed20261701/` the first run. `python visible_j.py` and
+   `python tank_visible_j.py` give the errors after the rotation and the two
+   crowding modes are removed from the estimates (post hoc).
+9. `part_K_phantom/code`: `python run_k.py`, `python posthoc_k.py`,
+   `python tank_reciprocity.py`. They need the phantom voltages
+   (`part_K_phantom/data/Phantom.xlsx`, not included) and the training arrays of
+   part D.
+10. `part_L_layershape/code`: `python layershape.py gate`,
+   `python layershape.py gen`, `python layershape.py test 0 1` (or several
+   shards, for example `test 0 4` to `test 3 4`), `python layershape.py agg`.
+   Needs the training arrays of parts D and J. `python tank_limit.py` needs the
+   tank recordings of part F.
 
 `run_all.py`, `run_e.py` and the test scripts of parts G to I use Windows calls to keep the computer awake.
 
@@ -103,7 +116,8 @@ the paper.
 - Measurements of the saline tank and the limb phantom, and trained weights:
   available from the corresponding authors on reasonable request. Scripts that
   read them stop with a missing-file error. Expected places are
-  `part_B_tank/data/`, `part_F_tankshift/data/` and `part_A_checks/run/lymph/`.
+  `part_B_tank/data/`, `part_F_tankshift/data/`, `part_A_checks/run/lymph/` and
+  `part_K_phantom/data/`.
 - Simulated data and per-case scores: regenerate with the steps above.
 - The analysis plans.
 

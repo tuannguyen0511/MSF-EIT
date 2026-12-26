@@ -4,8 +4,8 @@ title: "MSF-EIT: code and result tables for electrical impedance tomography with
 authors:
   - family-names: "Nguyen Diep"
     given-names: "Quoc Tuan"
-version: 1.1.0
-date-released: 2026-12-26
+version: 1.2.0
+date-released: 2026-12-27
 doi: 10.5281/zenodo.25628959
 repository-code: "https://github.com/tuannguyen0511/MSF-EIT"
 license: MIT

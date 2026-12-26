@@ -1,0 +1,2 @@
+uneven layer, nothing displaced, all attached, second map: crowding amplitude 4.89 deg (SD 0.26); direction minus thick side: mean -0.30, SD 2.57, largest 11.8 deg
+equivalent concentric layer: inner radius 0.913, crowding RMS 22.9 deg, at 90 deg -31.3 deg

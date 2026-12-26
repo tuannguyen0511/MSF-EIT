@@ -41,7 +41,7 @@ def fig2():
     sv = z["sv"]; a = ax[0]; a.bar(np.arange(1, 17), sv, color=Y, width=.7); a.plot([14, 15, 16], [.6] * 3, "x", color=R, ms=4, mew=1.2); a.text(16.6, 8, "3 modes with\nno effect", ha="right", va="bottom", color=R, size=7); a.set(xlabel="Mode of electrode displacement", ylabel="Singular value (rad$^{-1}$)", xticks=[1, 4, 7, 10, 13, 16]); title(a, "(a) Homogeneous disk")
     a = ax[1]; t = s[s.faults == 1]
     for n, l, c, m, ls in (("none", "Nominal angles", N, "v", ":"), ("model", "Model-based", B, "o", "--"), ("ridge", "Ridge", Y, "s", "-")): u = t[t.est == n]; a.plot(u.D, u.total, color=c, marker=m, ls=ls, ms=4, lw=1.4, label=l)
-    u = h[(h.group == "circ") & (h.faults == 1) & (h.estimate == "joint")].set_index("set"); a.plot(D, [u.error[f"circle_D{d}"] for d in D], ls="none", marker="D", ms=4.5, mfc="none", mec=G, mew=1, label="Joint (second test set)")
+    u = h[(h.group == "circ") & (h.faults == 1) & (h.estimate == "joint")].set_index("set"); a.plot(D, [u.error[f"circle_D{d}"] for d in D], ls="none", marker="D", ms=4.5, mfc="none", mec=G, mew=1, label="Joint (assumption test)")
     u = t[t.est == "none"]; a.plot(u.D, u.invisible, color=R, lw=1.1, ls=(0, (1, 1)), label="Invisible part"); a.set(xlabel="Displacement limit $D$ (deg)", ylabel="Angle error (deg RMS)", xticks=D, ylim=(0, 5.2)); a.legend(frameon=False, loc="upper left", handlelength=2.4, borderaxespad=.1, labelspacing=.3); title(a, "(b) One detached electrode")
     sys.path.insert(0, str(ROOT / "part_D_geometry/code")); import cfg; from msf_runtime import SETS
     if not glob.glob(str(E / "part_*.npz")): ax[2].text(.5, .5, "per-case scores\nnot included", ha="center", transform=ax[2].transAxes)
